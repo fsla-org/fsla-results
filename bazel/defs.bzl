@@ -16,7 +16,7 @@ def tree_part(parts = {}):
 
 def results_run(**kwargs):
     """A module of the checkout run by `bazel run` in it, on the environment's interpreter: its arguments follow `--`."""
-    _tool_run(venv = VENV, environment = True, **kwargs)
+    _tool_run(venv = VENV, **kwargs)
 
 def docrefs_test(**kwargs):
     """The doc references (fsla-devtools' `fsla_devtools.docrefs`), on the environment's interpreter, in the checkout."""
