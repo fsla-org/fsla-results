@@ -1,10 +1,17 @@
-"""fsla-results' graph machinery: its wrappers of fsla-devtools' rules (defs.bzl) and its front door stub."""
+"""fsla-results' graph machinery: its re-exports of fsla-devtools' rules (defs.bzl) and its front door stub."""
 
+load("@results_tree//:tree.bzl", "TRACKED")
 load(":defs.bzl", "tree_part")
 
-exports_files([
-    "bazel",
-    "defs.bzl",
-])
+exports_files(
+    [
+        "bazel",
+        "defs.bzl",
+    ],
+    visibility = ["//:__pkg__"],
+)
 
-tree_part()
+tree_part(
+    name = "tracked",
+    files = TRACKED[package_name()],
+)

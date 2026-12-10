@@ -3,12 +3,30 @@ file, so its files are this package's), the records' index as a build output, an
 
 load("@fsla_devtools//bazel:defs.bzl", "bazel_version_test", "hermetic_test", "results_index", "starlark_layout_test", "stub_test")
 load("@results_env//:flags.bzl", "VENV")
-load("//bazel:defs.bzl", "docrefs_test", "results_run", "tree_part", "tree_test")
+load("@results_tree//:tree.bzl", "TRACKED")
+load("//bazel:defs.bzl", "docrefs_test", "tool_run", "tree_part", "tree_test")
 
-exports_files(["requirements.lock"])
+#: the hermetic check's inputs, which fsla-devtools' macro reads
+exports_files(
+    [
+        ".bazelrc",
+        "MODULE.bazel",
+        "MODULE.bazel.lock",
+    ],
+    visibility = ["//:__subpackages__", "@fsla_devtools//bazel/private/macro:__pkg__"],
+)
+
+#: THE LOCK, which fsla-devtools' environment extension reads into the environment it composes (`MODULE.bazel`'s `lock`)
+exports_files(
+    ["requirements.lock"],
+    visibility = ["//visibility:public"],
+)
 
 #: this package's part of the tree, and the whole tree
-tree_part()
+tree_part(
+    name = "tracked",
+    files = TRACKED[package_name()],
+)
 
 filegroup(
     name = "tree",
@@ -16,6 +34,7 @@ filegroup(
         ":tracked",
         "//bazel:tracked",
     ],
+    visibility = ["@fsla_devtools//bazel/private/macro:__pkg__"],
 )
 
 #: every stored sample consistent (fsla_devtools.results' own check): a file under its producing target's label, its key
@@ -25,6 +44,7 @@ tree_test(
     size = "small",
     cmd = ["python3", "-m", "fsla_devtools.results", "--root", "records", "check"],
     data = [":tree"],
+    venv = VENV,
 )
 
 tree_test(
@@ -33,6 +53,7 @@ tree_test(
     cmd = ["python3", "-m", "fsla_devtools.mirror", "--check"],
     data = [":tree"],
     git = True,
+    venv = VENV,
 )
 
 #: every citation the README makes of the tree pinned and read (fsla-devtools' `fsla_devtools.docrefs`); the data holds
@@ -40,7 +61,10 @@ tree_test(
 docrefs_test(
     name = "docrefs",
     size = "small",
+    anchor = "//:MODULE.bazel",
     data = "//:MODULE.bazel",
+    python = "@results_env//:python",
+    tool = "@docrefs//:docrefs.py",
 )
 
 #: .bazelversion is the Bazel release fsla-devtools' shared pins are tested with
@@ -60,6 +84,7 @@ stub_test(
 starlark_layout_test(
     name = "starlark_layout",
     size = "small",
+    srcs = ["//:tree"],
     venv = VENV,
 )
 
@@ -92,7 +117,8 @@ results_index(
 )
 
 #: the store's command line (README.md): `bazel run //:results -- --root records check|show|index|sql|history|latest|...`
-results_run(
+tool_run(
     name = "results",
     module = "fsla_devtools.results",
+    venv = VENV,
 )
