@@ -1,0 +1,2631 @@
+{
+ "format": "warpline-observations/1",
+ "device": "NVIDIA B200",
+ "sms": 148,
+ "source": {
+  "kind": "measured",
+  "card": "NVIDIA B200",
+  "probe": "77b280980a622e88fe225973377b09ea2c4d75f6"
+ },
+ "about": "probes/sm100a.cu: each result's observations: every run of every count of the work in flight it was measured at (each run a rate in its stream's canonical unit at the cycle counter's own clock, an SM's own a cycle an SM, the device's a nanosecond, its SMs at once; a cost's cycles), the clock each run's counter read, NVML's SM clock while the count's launches ran, 5 launches a count after a warm-up, a CTA an SM; its checks' comparisons against the host; the waits that gave up; what the probe's own control did. The card's writer judges them",
+ "rows": [
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 1,
+   "chain": false,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 2 in flight: accumulators",
+     "checked": 151552,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulators",
+     "checked": 303104,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulators",
+     "checked": 606208,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulators",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 24 in flight: accumulators",
+     "checked": 1818624,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulators",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 48 in flight: accumulators",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 60 in flight: accumulators",
+     "checked": 4546560,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "limit": "registers",
+   "sweep": [
+    {
+     "in_flight": 2,
+     "runs": [
+      0.285068548,
+      0.285250179,
+      0.285291308,
+      0.285214701,
+      0.285198314
+     ],
+     "run_clocks": [
+      1.84256973,
+      1.84396805,
+      1.84407222,
+      1.84382006,
+      1.84380023
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 4,
+     "runs": [
+      0.363020918,
+      0.363075505,
+      0.363030106,
+      0.362972048,
+      0.362973391
+     ],
+     "run_clocks": [
+      1.84388799,
+      1.84398745,
+      1.84391666,
+      1.84379727,
+      1.84378104
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.419921776,
+      0.418927245,
+      0.419019965,
+      0.418945061,
+      0.418940313
+     ],
+     "run_clocks": [
+      1.84408978,
+      1.84315364,
+      1.84313667,
+      1.84311869,
+      1.84316129
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.455271534,
+      0.454833029,
+      0.454852047,
+      0.454852698,
+      0.454945034
+     ],
+     "run_clocks": [
+      1.8435298,
+      1.84321804,
+      1.8431174,
+      1.84313834,
+      1.84321225
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 24,
+     "runs": [
+      0.468705642,
+      0.468344283,
+      0.468298424,
+      0.468370934,
+      0.468287766
+     ],
+     "run_clocks": [
+      1.84357361,
+      1.84323405,
+      1.84317176,
+      1.84322629,
+      1.84320157
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.47597245,
+      0.475267631,
+      0.475251852,
+      0.475454269,
+      0.475222315
+     ],
+     "run_clocks": [
+      1.84381383,
+      1.84317905,
+      1.8431417,
+      1.84334254,
+      1.84318235
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 48,
+     "runs": [
+      0.48332026,
+      0.482384434,
+      0.482298805,
+      0.482528432,
+      0.48229751
+     ],
+     "run_clocks": [
+      1.84391651,
+      1.8431825,
+      1.84303465,
+      1.84322012,
+      1.8431146
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 60,
+     "runs": [
+      0.485874441,
+      0.485638961,
+      0.485448002,
+      0.485642268,
+      0.485400917
+     ],
+     "run_clocks": [
+      1.84359979,
+      1.84342286,
+      1.84319121,
+      1.84327182,
+      1.84314352
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: 60 independent accumulators a warp, 4 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 1,
+   "chain": true,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "accumulators",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 1,
+     "runs": [
+      0.165823807,
+      0.165835169,
+      0.165855996,
+      0.165849765,
+      0.165822767
+     ],
+     "run_clocks": [
+      1.8432574,
+      1.84320848,
+      1.84323494,
+      1.84321391,
+      1.84319159
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: one accumulator a warp, each MMA into the one before it, 4 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 2,
+   "chain": false,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 2 in flight: accumulators",
+     "checked": 303104,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulators",
+     "checked": 606208,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulators",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulators",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 24 in flight: accumulators",
+     "checked": 3637248,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 2,
+     "runs": [
+      0.465211246,
+      0.452094479,
+      0.474356912,
+      0.485399914,
+      0.446998008
+     ],
+     "run_clocks": [
+      1.75125572,
+      1.80242959,
+      1.71670698,
+      1.67833956,
+      1.83267608
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 4,
+     "runs": [
+      0.49800454,
+      0.497909867,
+      0.497899771,
+      0.49793174,
+      0.497900289
+     ],
+     "run_clocks": [
+      1.84334322,
+      1.84313863,
+      1.84291793,
+      1.84293508,
+      1.84295472
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.497891449,
+      0.497804984,
+      0.497802181,
+      0.497882103,
+      0.497860022
+     ],
+     "run_clocks": [
+      1.84331651,
+      1.84320433,
+      1.84315664,
+      1.84299624,
+      1.84289091
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.497942579,
+      0.497935607,
+      0.49787663,
+      0.497782043,
+      0.49774981
+     ],
+     "run_clocks": [
+      1.84330794,
+      1.84329502,
+      1.84329394,
+      1.84312154,
+      1.8429055
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 24,
+     "runs": [
+      0.497929068,
+      0.497848889,
+      0.497786018,
+      0.497911425,
+      0.49777751
+     ],
+     "run_clocks": [
+      1.84334273,
+      1.84322656,
+      1.84309805,
+      1.84306603,
+      1.8429812
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: 4 independent accumulators a warp, 8 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 2,
+   "chain": true,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "accumulators",
+     "checked": 151552,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 1,
+     "runs": [
+      0.331910778,
+      0.331765398,
+      0.331799016,
+      0.331810446,
+      0.331823838
+     ],
+     "run_clocks": [
+      1.84333913,
+      1.8430156,
+      1.84296213,
+      1.84301042,
+      1.84297903
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: one accumulator a warp, each MMA into the one before it, 8 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 3,
+   "chain": false,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 2 in flight: accumulators",
+     "checked": 454656,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulators",
+     "checked": 909312,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulators",
+     "checked": 1818624,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulators",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 24 in flight: accumulators",
+     "checked": 5455872,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 2,
+     "runs": [
+      0.497896239,
+      0.493634495,
+      0.493554399,
+      0.49774489,
+      0.497739807
+     ],
+     "run_clocks": [
+      1.84314606,
+      1.8425034,
+      1.84219734,
+      1.84269158,
+      1.84279637
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 4,
+     "runs": [
+      0.497926319,
+      0.497863632,
+      0.497738688,
+      0.497749241,
+      0.497800537
+     ],
+     "run_clocks": [
+      1.84329283,
+      1.84289689,
+      1.84295958,
+      1.84290331,
+      1.84291547
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.497985973,
+      0.497740946,
+      0.49774128,
+      0.497723093,
+      0.497784346
+     ],
+     "run_clocks": [
+      1.84337752,
+      1.84288243,
+      1.84288119,
+      1.84288835,
+      1.84297971
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.497837195,
+      0.49776642,
+      0.497765136,
+      0.497684961,
+      0.497688924
+     ],
+     "run_clocks": [
+      1.84329583,
+      1.84315359,
+      1.84302504,
+      1.84296076,
+      1.84295038
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 24,
+     "runs": [
+      0.497776007,
+      0.497781121,
+      0.497734152,
+      0.497696411,
+      0.497663045
+     ],
+     "run_clocks": [
+      1.84324909,
+      1.84316564,
+      1.84302134,
+      1.84293753,
+      1.84292352
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: 8 independent accumulators a warp, 12 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 3,
+   "chain": true,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "accumulators",
+     "checked": 227328,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 1,
+     "runs": [
+      0.498023405,
+      0.49777402,
+      0.497777208,
+      0.49773726,
+      0.497809148
+     ],
+     "run_clocks": [
+      1.84330351,
+      1.84285026,
+      1.84288575,
+      1.8428015,
+      1.8428277
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: one accumulator a warp, each MMA into the one before it, 12 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 4,
+   "chain": false,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 2 in flight: accumulators",
+     "checked": 606208,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulators",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulators",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulators",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 24 in flight: accumulators",
+     "checked": 7274496,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 2,
+     "runs": [
+      0.489648755,
+      0.488583489,
+      0.487788757,
+      0.488390074,
+      0.489638401
+     ],
+     "run_clocks": [
+      1.82269648,
+      1.82685712,
+      1.82995192,
+      1.83110321,
+      1.81640874
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 4,
+     "runs": [
+      0.497707182,
+      0.497784676,
+      0.497822523,
+      0.497785684,
+      0.497639928
+     ],
+     "run_clocks": [
+      1.8428312,
+      1.84290217,
+      1.84293942,
+      1.84289844,
+      1.84283201
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.497825323,
+      0.497675131,
+      0.497720039,
+      0.497639761,
+      0.497640748
+     ],
+     "run_clocks": [
+      1.8431258,
+      1.84294343,
+      1.8429061,
+      1.84290354,
+      1.84297726
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.497824413,
+      0.497629865,
+      0.497558056,
+      0.497683012,
+      0.497662466
+     ],
+     "run_clocks": [
+      1.84319045,
+      1.84292085,
+      1.84288381,
+      1.84296905,
+      1.84297098
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 24,
+     "runs": [
+      0.497817104,
+      0.497716949,
+      0.497655016,
+      0.49764656,
+      0.497654882
+     ],
+     "run_clocks": [
+      1.84325069,
+      1.84296358,
+      1.8429769,
+      1.84300822,
+      1.84299352
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: 24 independent accumulators a warp, 16 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m16n8k16",
+   "dtype": "f16.f32",
+   "warpgroups": 4,
+   "chain": true,
+   "a_registers": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "accumulators",
+     "checked": 303104,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 1,
+     "runs": [
+      0.497785432,
+      0.497822629,
+      0.497674732,
+      0.497794114,
+      0.49775502
+     ],
+     "run_clocks": [
+      1.84203558,
+      1.84206225,
+      1.84190735,
+      1.84204211,
+      1.84165211
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "mma.sync m16n8k16 f16 into f32: one accumulator a warp, each MMA into the one before it, 16 warps a CTA, the fragments read once, before the loop"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n64k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0182792711,
+      0.0183541974,
+      0.0183568785,
+      0.0184023969,
+      0.0184152146
+     ],
+     "run_clocks": [
+      1.81328864,
+      1.82502626,
+      1.83183057,
+      1.8373151,
+      1.83931577
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0194103197,
+      0.0194040926,
+      0.0194620614,
+      0.0194915426,
+      0.0195017543
+     ],
+     "run_clocks": [
+      1.81664746,
+      1.82489703,
+      1.83430439,
+      1.83742326,
+      1.83890512
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0200014072,
+      0.0200341557,
+      0.0200512099,
+      0.0200838144,
+      0.0201083878
+     ],
+     "run_clocks": [
+      1.81226187,
+      1.82350019,
+      1.83162031,
+      1.83655106,
+      1.83841238
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0203310037,
+      0.0203724556,
+      0.0203722207,
+      0.0204030053,
+      0.0204169315
+     ],
+     "run_clocks": [
+      1.81291578,
+      1.82353597,
+      1.83153058,
+      1.83612661,
+      1.83810201
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 32 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n128k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0154186365,
+      0.0154939948,
+      0.0155121739,
+      0.0155383085,
+      0.0155357645
+     ],
+     "run_clocks": [
+      1.80676684,
+      1.82771353,
+      1.83623558,
+      1.83887603,
+      1.84092365
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0154845036,
+      0.0155003916,
+      0.015533538,
+      0.0155369075,
+      0.0155366198
+     ],
+     "run_clocks": [
+      1.81847416,
+      1.83090869,
+      1.83728757,
+      1.83945246,
+      1.84092515
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0154725618,
+      0.0155152343,
+      0.0155061455,
+      0.0155205806,
+      0.0155424301
+     ],
+     "run_clocks": [
+      1.81887736,
+      1.82844768,
+      1.83297249,
+      1.83779702,
+      1.8393122
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0154470484,
+      0.0155103047,
+      0.0155285344,
+      0.0155444355,
+      0.0155368142
+     ],
+     "run_clocks": [
+      1.81014094,
+      1.82316978,
+      1.83216047,
+      1.83856163,
+      1.8394635
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 8 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n192k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0103284622,
+      0.0103557479,
+      0.010360834,
+      0.0103628264,
+      0.0103721814
+     ],
+     "run_clocks": [
+      1.82115192,
+      1.835845,
+      1.8401367,
+      1.84184045,
+      1.84148356
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0103436951,
+      0.0103582667,
+      0.0103582502,
+      0.0103717146,
+      0.0103701114
+     ],
+     "run_clocks": [
+      1.82383022,
+      1.83710396,
+      1.84045865,
+      1.84163513,
+      1.84109564
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0103314231,
+      0.0103559913,
+      0.0103629364,
+      0.0103602052,
+      0.010358656
+     ],
+     "run_clocks": [
+      1.82896179,
+      1.836552,
+      1.83873635,
+      1.84011136,
+      1.8413464
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0103294466,
+      0.010360827,
+      0.0103556156,
+      0.0103690758,
+      0.0103739414
+     ],
+     "run_clocks": [
+      1.82158065,
+      1.83583122,
+      1.8396939,
+      1.84141684,
+      1.84137721
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 32 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n256k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0077636392,
+      0.00777029994,
+      0.00777772041,
+      0.00778504707,
+      0.00777115086
+     ],
+     "run_clocks": [
+      1.83052859,
+      1.84009389,
+      1.84229981,
+      1.8422674,
+      1.84184695
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.00775325175,
+      0.00778023191,
+      0.00776987925,
+      0.00777339667,
+      0.00778168549
+     ],
+     "run_clocks": [
+      1.83170998,
+      1.84046893,
+      1.84075898,
+      1.84188123,
+      1.84275352
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.00775620231,
+      0.00777852166,
+      0.00777158736,
+      0.00777251481,
+      0.00778312158
+     ],
+     "run_clocks": [
+      1.83197866,
+      1.8396388,
+      1.84071434,
+      1.84193568,
+      1.84287803
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.00776694983,
+      0.00777140599,
+      0.00778100229,
+      0.00777747348,
+      0.00777910622
+     ],
+     "run_clocks": [
+      1.83045965,
+      1.83957515,
+      1.84219299,
+      1.84184285,
+      1.84243568
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 16 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n64k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 1212416,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0235896472,
+      0.0236531861,
+      0.0237380822,
+      0.0237689451,
+      0.0237855947
+     ],
+     "run_clocks": [
+      1.79538725,
+      1.81230178,
+      1.82183613,
+      1.82734238,
+      1.82978866
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0305182287,
+      0.0306117238,
+      0.0306595518,
+      0.0307497873,
+      0.030767362
+     ],
+     "run_clocks": [
+      1.78667288,
+      1.80369007,
+      1.81437707,
+      1.823316,
+      1.82767827
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0307349448,
+      0.0308561582,
+      0.0309609844,
+      0.0309668198,
+      0.0310041541
+     ],
+     "run_clocks": [
+      1.78185502,
+      1.80085979,
+      1.8136589,
+      1.82050492,
+      1.82474211
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0307192661,
+      0.0308086387,
+      0.0309046376,
+      0.0309577154,
+      0.0309727955
+     ],
+     "run_clocks": [
+      1.77101953,
+      1.79681214,
+      1.81061124,
+      1.82023862,
+      1.82396952
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from tensor memory, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 16 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n128k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0154487354,
+      0.0155020313,
+      0.0155319425,
+      0.01553847,
+      0.0155448804
+     ],
+     "run_clocks": [
+      1.80806718,
+      1.8257562,
+      1.83614577,
+      1.83978096,
+      1.84035811
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0155112939,
+      0.0155327344,
+      0.0155170407,
+      0.0155294067,
+      0.0155439215
+     ],
+     "run_clocks": [
+      1.82476683,
+      1.83431521,
+      1.83668145,
+      1.83859624,
+      1.84006038
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0154811306,
+      0.015500821,
+      0.0155166825,
+      0.0155408891,
+      0.015542656
+     ],
+     "run_clocks": [
+      1.82207702,
+      1.83197496,
+      1.83468135,
+      1.8370329,
+      1.83805394
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0154777524,
+      0.0155090924,
+      0.0155262405,
+      0.0155499783,
+      0.0155459316
+     ],
+     "run_clocks": [
+      1.81806751,
+      1.83069332,
+      1.8340618,
+      1.83677848,
+      1.83900061
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from tensor memory, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 4 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n192k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 3637248,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.0103345378,
+      0.0103596375,
+      0.0103601157,
+      0.0103678986,
+      0.0103945795
+     ],
+     "run_clocks": [
+      1.82188844,
+      1.83699743,
+      1.84019576,
+      1.8423817,
+      1.84274005
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.0103421392,
+      0.0103636012,
+      0.0103610492,
+      0.0103594681,
+      0.0103630789
+     ],
+     "run_clocks": [
+      1.83254484,
+      1.83834473,
+      1.83975595,
+      1.84079061,
+      1.84145234
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.0103295745,
+      0.0103505221,
+      0.0103671514,
+      0.0103611676,
+      0.0103587047
+     ],
+     "run_clocks": [
+      1.82497855,
+      1.83520456,
+      1.83874151,
+      1.83980342,
+      1.84078915
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.0103295898,
+      0.0103591809,
+      0.0103594455,
+      0.0103706016,
+      0.0103731878
+     ],
+     "run_clocks": [
+      1.82128767,
+      1.83625937,
+      1.84031481,
+      1.84162667,
+      1.84144228
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from tensor memory, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 4 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m128n256k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": true,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.00775917562,
+      0.00777495834,
+      0.00777701289,
+      0.00777439438,
+      0.00777793714
+     ],
+     "run_clocks": [
+      1.83209017,
+      1.83971065,
+      1.84087034,
+      1.84159335,
+      1.84219692
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.00776752032,
+      0.00777357797,
+      0.00778185357,
+      0.00777112883,
+      0.00777573715
+     ],
+     "run_clocks": [
+      1.83113876,
+      1.84070584,
+      1.84209461,
+      1.84138888,
+      1.84220259
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.00775933731,
+      0.00778087241,
+      0.00777116049,
+      0.00777605147,
+      0.00778172076
+     ],
+     "run_clocks": [
+      1.83291712,
+      1.83980288,
+      1.84086688,
+      1.84202505,
+      1.84264195
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.00776795466,
+      0.00777480926,
+      0.00777091471,
+      0.0077770689,
+      0.00777911513
+     ],
+     "run_clocks": [
+      1.83337922,
+      1.8394376,
+      1.84128523,
+      1.84209328,
+      1.8426399
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::1.kind::f16, A from tensor memory, B a shared tile, warp 0 of a CTA an SM issuing (one lane elect.sync chose once) 16 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m256n128k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 2424832,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.00771446485,
+      0.00774794478,
+      0.00776660606,
+      0.00777011865,
+      0.00776639275
+     ],
+     "run_clocks": [
+      1.80595454,
+      1.82265116,
+      1.83374857,
+      1.83834002,
+      1.83973522
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.00772052184,
+      0.00774825447,
+      0.00775939916,
+      0.00776843665,
+      0.00776669136
+     ],
+     "run_clocks": [
+      1.8127258,
+      1.8265078,
+      1.83534965,
+      1.83843031,
+      1.83935651
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.00773641749,
+      0.00776068666,
+      0.00776569052,
+      0.00776613606,
+      0.00776794109
+     ],
+     "run_clocks": [
+      1.8169477,
+      1.82894055,
+      1.83570089,
+      1.83887233,
+      1.84019017
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.00773489229,
+      0.00775546766,
+      0.00776083216,
+      0.00776780343,
+      0.00776895656
+     ],
+     "run_clocks": [
+      1.81870405,
+      1.82895446,
+      1.83439848,
+      1.83765751,
+      1.8398469
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::2.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA pair's even CTA issuing (one lane elect.sync chose once) 16 steps a commit group into one accumulator, the group before it waited for"
+  },
+  {
+   "stream": "tensor",
+   "shape": "m256n256k16",
+   "dtype": "bf16.f32",
+   "chain": true,
+   "a_registers": false,
+   "a_tmem": false,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "at 4 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 4 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 8 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 16 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "at 32 in flight: accumulator cells (16 x the steps)",
+     "checked": 4849664,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "sweep": [
+    {
+     "in_flight": 4,
+     "runs": [
+      0.00387824303,
+      0.0038852769,
+      0.00389003307,
+      0.00389899884,
+      0.00388716797
+     ],
+     "run_clocks": [
+      1.82998176,
+      1.83967416,
+      1.84251782,
+      1.84375279,
+      1.84207079
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 8,
+     "runs": [
+      0.00387723079,
+      0.00388667609,
+      0.00388411699,
+      0.00388446934,
+      0.00388962427
+     ],
+     "run_clocks": [
+      1.83244076,
+      1.83988518,
+      1.84048047,
+      1.84159917,
+      1.84255671
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 16,
+     "runs": [
+      0.00387710613,
+      0.00388653411,
+      0.00389008321,
+      0.00388609906,
+      0.00389074189
+     ],
+     "run_clocks": [
+      1.83183877,
+      1.83856573,
+      1.84166907,
+      1.84180473,
+      1.84274968
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    },
+    {
+     "in_flight": 32,
+     "runs": [
+      0.00387810123,
+      0.00388693423,
+      0.00388511699,
+      0.00388766297,
+      0.00388930434
+     ],
+     "run_clocks": [
+      1.83258893,
+      1.83853042,
+      1.84077779,
+      1.84219694,
+      1.84260511
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.mma.cta_group::2.kind::f16, A from a shared tile, B a shared tile, warp 0 of a CTA pair's even CTA issuing (one lane elect.sync chose once) 4 steps a commit group into one accumulator, the group before it waited for"
+  }
+ ],
+ "measures": [
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 8,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      434.496086,
+      434.683863,
+      435.225749,
+      435.282773,
+      435.145954
+     ],
+     "run_clocks": [
+      1.83556964,
+      1.83547473,
+      1.83458535,
+      1.83469428,
+      1.83422342
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x8, 8 a warp a trip and one wait, 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 16,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      527.955739,
+      528.035815,
+      528.391836,
+      528.906122,
+      528.696804
+     ],
+     "run_clocks": [
+      1.82651421,
+      1.82686724,
+      1.83068883,
+      1.83356031,
+      1.83471045
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x16, 8 a warp a trip and one wait, 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 32,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      698.598723,
+      699.61356,
+      699.137524,
+      699.652986,
+      700.129205
+     ],
+     "run_clocks": [
+      1.82697043,
+      1.83394694,
+      1.83505532,
+      1.83735643,
+      1.83821942
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x32, 8 a warp a trip and one wait, 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 8,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      597.613412,
+      597.261547,
+      596.845771,
+      598.371158,
+      598.205831
+     ],
+     "run_clocks": [
+      1.82700077,
+      1.83177261,
+      1.8349632,
+      1.83953175,
+      1.84088558
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x8, 8 a warp a trip and one wait, 16 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 16,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      648.864705,
+      650.005123,
+      650.324334,
+      650.015322,
+      649.750302
+     ],
+     "run_clocks": [
+      1.82910741,
+      1.83485449,
+      1.83441027,
+      1.83378281,
+      1.83374907
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x16, 8 a warp a trip and one wait, 16 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.st",
+   "shape": "32x32b",
+   "columns": 32,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' last trip read back",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      724.808862,
+      725.672522,
+      725.383072,
+      725.255635,
+      725.433097
+     ],
+     "run_clocks": [
+      1.84101567,
+      1.8425983,
+      1.8424525,
+      1.84237265,
+      1.84239884
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.st.32x32b.x32, 8 a warp a trip and one wait, 16 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 8,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      75.4882541,
+      75.4200479,
+      75.3915239,
+      75.3956529,
+      75.3952981
+     ],
+     "run_clocks": [
+      1.83969073,
+      1.84159836,
+      1.84217312,
+      1.8424993,
+      1.84232491
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x8, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 16,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      110.052808,
+      110.048888,
+      110.128859,
+      110.122959,
+      110.087206
+     ],
+     "run_clocks": [
+      1.84208125,
+      1.84232495,
+      1.84276866,
+      1.84286739,
+      1.84275261
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x16, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 32,
+   "warps": 4,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 18944,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      142.892013,
+      142.933465,
+      142.943566,
+      142.964362,
+      143.014383
+     ],
+     "run_clocks": [
+      1.8421302,
+      1.84281031,
+      1.84279581,
+      1.84284603,
+      1.84312767
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x32, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 4 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 8,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      240.989884,
+      241.059693,
+      241.191881,
+      241.493885,
+      241.353217
+     ],
+     "run_clocks": [
+      1.80165955,
+      1.80347142,
+      1.80505557,
+      1.80532802,
+      1.80263274
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x8, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 16 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 16,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      319.421634,
+      319.951356,
+      321.627752,
+      320.025744,
+      319.761293
+     ],
+     "run_clocks": [
+      1.82713482,
+      1.82493504,
+      1.82539705,
+      1.82562273,
+      1.83595559
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x16, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 16 warps a CTA an SM: the bytes a cycle an SM"
+  },
+  {
+   "measure": "tmem.access",
+   "op": "tcgen05.ld",
+   "shape": "32x32b",
+   "columns": 32,
+   "warps": 16,
+   "sms": 148,
+   "checks": [
+    {
+     "what": "CTAs an SM holds (one CTA an SM): observed 1, expected 1",
+     "checked": 1,
+     "wrong": 0
+    },
+    {
+     "what": "lanes' sums of the words loaded",
+     "checked": 75776,
+     "wrong": 0
+    }
+   ],
+   "waits_gave_up": 0,
+   "one_count": true,
+   "sweep": [
+    {
+     "in_flight": 8,
+     "runs": [
+      390.233788,
+      389.95671,
+      390.470847,
+      390.427367,
+      390.21736
+     ],
+     "run_clocks": [
+      1.80786049,
+      1.80735903,
+      1.80807444,
+      1.80812362,
+      1.80776556
+     ],
+     "sms": 148,
+     "nvml_sm_ghz": 1.845
+    }
+   ],
+   "probe": "tcgen05.ld.32x32b.x32, one at a time a warp, each waited and its address reading the sum of the one before (a dependent round trip, a latency's rate), 16 warps a CTA an SM: the bytes a cycle an SM"
+  }
+ ],
+ "measured": [
+  "tensor",
+  "tmem.access"
+ ],
+ "locked_mhz": 1950
+}

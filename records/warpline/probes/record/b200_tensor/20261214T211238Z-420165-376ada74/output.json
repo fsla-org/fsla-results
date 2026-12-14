@@ -1,0 +1,13 @@
+{
+ "card": "NVIDIA B200",
+ "commit": "77b280980a622e88fe225973377b09ea2c4d75f6",
+ "format": "warpline-recording/1",
+ "label": "@warpline//probes/record:b200_tensor",
+ "locks_mhz": [
+  1950
+ ],
+ "probe": "probes/sm100a.cu",
+ "tables": {
+  "1950": "b200_tensor/rates.json"
+ }
+}
