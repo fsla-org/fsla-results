@@ -1,0 +1,161 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "full",
+ "program": "probes/sm100a.cu",
+ "commit": "16bc86a2f643f9226aae1d4df0f0e5e86bb5feab",
+ "card": "NVIDIA B200",
+ "locked_mhz": 1500,
+ "cases": 48,
+ "written": 48,
+ "missing": [],
+ "process_failures": [],
+ "groups": [
+  6
+ ],
+ "states": {
+  "g6.rmma.bf16.chain.w1": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k16.w1": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k32.w1": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.chain.w4": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k16.w4": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k32.w4": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.chain.w8": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k16.w8": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k32.w8": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.chain.w12": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k16.w12": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n72.k32.w12": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.ld": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.ld.prefetch": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.st": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.trip": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.trip_mma": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.trip_mma.prefetch": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.tmem.n72.first_use": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.mix.sparse.local": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.mix.sparse.red": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.mix.dense.local": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.mix.dense.red": {
+   "file": "core-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k16.w1": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k32.w1": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.chain.w1": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.n72.k16.w1": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k16.w4": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k32.w4": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.chain.w4": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.n72.k16.w4": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k16.w8": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k32.w8": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.chain.w8": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.n72.k16.w8": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k16.w12": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.bf16.n40.k32.w12": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.chain.w12": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.rmma.f16.n72.k16.w12": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.ld": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.ld.prefetch": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.st": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.trip": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.trip_mma": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.trip_mma.prefetch": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.tmem.n40.first_use": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.mix.sparse.red.shared_rows": {
+   "file": "sweep-g6.jsonl"
+  },
+  "g6.mix.dense.red.shared_rows": {
+   "file": "sweep-g6.jsonl"
+  }
+ }
+}

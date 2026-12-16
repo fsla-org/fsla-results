@@ -1,0 +1,3 @@
+diagnose: 23 case(s) from g6.rmma.bf16.chain.w1, 118 s
+diagnose: 25 case(s) from g6.rmma.bf16.n40.k16.w1, 113 s
+diagnose: full done in 9 s
