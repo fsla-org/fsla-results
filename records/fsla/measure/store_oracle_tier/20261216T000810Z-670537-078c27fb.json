@@ -1,0 +1,51 @@
+{
+ "format": 2,
+ "key": "29bf43ee2b5922cb55d4bd46",
+ "label": "@fsla//measure:store_oracle_tier",
+ "ok": true,
+ "output": "20261216T000810Z-670537-078c27fb/output.json",
+ "provenance": {
+  "checkouts": {
+   "//measure:oracle_tier": {
+    "branch": null,
+    "checkout": "t815",
+    "diff_sha256": null,
+    "git_sha": "11fbdc8f0217ff0514d8b18ae90dc01c9fc8c830"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261216T000810Z-670537-078c27fb",
+ "semantics": {
+  "args": [],
+  "file": "measure/oracle_tier.json",
+  "inputs": {
+   "//csrc/fsla/src/carry:oracle.batch0": "c18f952512c5be091b144afb86534efc7cd5146a7ba0dafcb047acc5dbb646a2",
+   "//csrc/fsla/src/carry:oracle.batch1": "dbdb628d0517873c61fc8807e3138d1e2e9b972d50a3d7331f971bb474b3f4b8",
+   "//csrc/fsla/src/carry:oracle.batch2": "6d0d0f608df938ac5b2b934d26edd4e5e3cc0e9da2077e5d86bb3666f85bc755",
+   "//csrc/fsla/src/carry:oracle.batch3": "543c91c0e279758c7b87354d8e0ce559a0100b1639af4d6fbd432733b0acd273",
+   "//csrc/fsla/src/decode:oracle.batch0": "155a3fd241b5f5dd8257cd01f85d4c3c86f558dfa6d00ff544c8dc9674c0a617",
+   "//csrc/fsla/src/decode:oracle.batch1": "a6d2723fa161e8b89f8e7404e65844921ac30e659343bceeef93df8d2085182b",
+   "//csrc/fsla/src/decode:oracle.batch2": "cf374242e2669ae6b5e6c0335171a8a96e2a29c39456b53e4bebc0e8caece8c1",
+   "//csrc/fsla/src/decode:oracle.batch3": "d39af81b83b24d5591982f15f73404d6241e6a7f5124002034097d17d06e6a01",
+   "//csrc/fsla/src/decode:oracle.batch4": "340619052d720113d8639a818de5aaa76bbc7e659d0b19a57c42d67789c27110",
+   "//csrc/fsla/src/intra:oracle.batch0": "88804a94d13bbd0af61b6db349d75bbaef9e2c8f00b3eea901b63c1601077908",
+   "//csrc/fsla/src/intra:oracle.batch1": "284946842586f8285d83e39e570d2f4234a5390300e17b9d99005f6e2089820d",
+   "//csrc/fsla/src/intra:oracle.batch2": "44e121d364cc9742568ad131dadb5894b8a0d04ffb11df2a8fb4272279ad9a89",
+   "//csrc/fsla/src/intra:oracle.batch3": "b41410f909cb2a115e42212bdeed6ac9c46637c374ffc0a7a54727fac1875bdc",
+   "//csrc/fsla/src/produce:oracle.batch0": "36f86f538458960ac12b17bf1fa65221f18e899f97acffe6f9216ee8cee8004f",
+   "//csrc/fsla/src/produce:oracle.batch1": "5d9ff2063a5c924655024607710f1f4d15cc7d9c63a32e3d1e71b444387d731c",
+   "//csrc/fsla/src/readout:oracle.batch0": "94c1bc5b2a0514b230ad23a6747376efd8b4c6ffa83494b865c27ac156c17aac",
+   "//csrc/fsla/src/readout:oracle.batch1": "dd2f46f98b88dcb3632564ef04ab5f1af6ac0475070ac6bd5fdbdfb665c82e73",
+   "//csrc/fsla/src/readout:oracle.batch2": "b206a217dceba61628c7b2347a42eaf2fffc8d0312b249bf15a817fe87942893",
+   "//csrc/fsla/src/readout:oracle.batch3": "78493651b7c8c6b268691b82f26791b4ee9108c59f05323bc87707c4341392dc",
+   "//hardware/kernels/prefill/tests:oracle.batch0": "7af43e5f204a6b719fc0becbbb59f8666c221af77917185bf82187a2b875c3ee",
+   "//hardware/kernels/prefill/tests:oracle.batch1": "1f4d6171b8b585fb61fbf84cb84b4556852ec2a9ebcd6ec949fed48baa007e8c",
+   "//measure:oracle_tier.py": "deb1b36939b3805ba19a472aa8623f4079ed74204d271fd772b5d84ec05fe01c",
+   "@fsla_env//:venv": "c87483738284ef458e8b26386f5832805204a0246fd1f4e65c42104645a75358"
+  },
+  "source": "//measure:oracle_tier"
+ },
+ "utc": "2026-12-16T00:08:10Z",
+ "wall_s": null
+}
