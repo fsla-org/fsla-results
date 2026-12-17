@@ -1,0 +1,34 @@
+{
+ "format": 2,
+ "key": "ae181c244c69c9fb94893f7e",
+ "label": "@warpline//probes/record:b200_1650",
+ "ok": true,
+ "output": "20261217T224059Z-987794-1cfd4973/output.json",
+ "parts": [
+  "b200_1650/rates.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "warpline": {
+    "branch": null,
+    "checkout": "warpline",
+    "diff_sha256": null,
+    "git_sha": "cb0fe5c4827f33b73c7cf86234c01ec97d5b9790"
+   }
+  },
+  "device": "NVIDIA B200",
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {}
+ },
+ "run": "20261217T224059Z-987794-1cfd4973",
+ "semantics": {
+  "card": "NVIDIA B200",
+  "locks_mhz": [
+   1650
+  ],
+  "measures": "a card's rates and costs by the probe at locked SM clocks",
+  "probe": "probes/sm100a.cu"
+ },
+ "utc": "2026-12-17T22:40:59Z",
+ "wall_s": null
+}
