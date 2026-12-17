@@ -1,0 +1,26 @@
+diagnose: 49 case(s) from g9.ld.32x32b.x16.b2.w4, 155 s
+diagnose: 1 case(s) from g9.fed.resident.n256.d2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d2.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d2.hbm, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d3.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d3.hbm, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d4.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d4.hbm, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d2.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d2.hbm, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d3.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d3.hbm, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d4.l2, 63 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d4.hbm, 63 s
+diagnose: 6 case(s) from g9.store.direct.w4, 78 s
+diagnose: 1 case(s) from g9.store.staged.w4, 63 s
+diagnose: 1 case(s) from g9.store.staged.w8, 63 s
+diagnose: 5 case(s) from g9.sweep.max.n32.w8.alone, 72 s
+diagnose: 8 case(s) from g9.ld.32x32b.x64.b4.w4, 70 s
+diagnose: 1 case(s) from g9.ld.16x64b.x16.b2.w4, 62 s
+diagnose: 1 case(s) from g9.ld.16x64b.x32.b2.w4, 62 s
+diagnose: 1 case(s) from g9.ld.16x64b.x64.b2.w4, 62 s
+diagnose: 1 case(s) from g9.ld.16x128b.x16.b2.w4, 62 s
+diagnose: 1 case(s) from g9.ld.16x128b.x32.b2.w4, 62 s
+diagnose: 2 case(s) from g9.ld.16x128b.x64, 62 s
+diagnose: full done in 18 s

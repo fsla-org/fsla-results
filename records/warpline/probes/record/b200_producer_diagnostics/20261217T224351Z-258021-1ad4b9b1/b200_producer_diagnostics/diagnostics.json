@@ -1,0 +1,287 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "full",
+ "program": "probes/sm100a.cu",
+ "commit": "cb0fe5c4827f33b73c7cf86234c01ec97d5b9790",
+ "card": "NVIDIA B200",
+ "locked_mhz": 1500,
+ "cases": 90,
+ "written": 90,
+ "missing": [],
+ "process_failures": [],
+ "groups": [
+  9
+ ],
+ "states": {
+  "g9.ld.32x32b.x16.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b4.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b4.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b4.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b4.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.chain_alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.sw128x4.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.sw128x4.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.resident.n256.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d2.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d3.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d3.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d4.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d4.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d2.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d3.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d3.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d4.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d4.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct_ffma.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct_ffma.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.lane.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.lane.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.staged.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.staged.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b4.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b4.w8": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.32x32b.x128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.sweep.three.n64": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.64k.sw128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.128k.sw128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.128k.s2": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.store.dram_reads": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x16.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x32.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x64.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x16.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x32.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x64": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.fragment.whole": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  }
+ }
+}
