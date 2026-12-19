@@ -1,0 +1,426 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "full",
+ "program": "probes/sm100a.cu",
+ "commit": "c37c746f62f04316e8d987188cfa420f9550121a",
+ "card": "NVIDIA B200",
+ "locked_mhz": 1500,
+ "cases": 134,
+ "written": 134,
+ "missing": [],
+ "process_failures": [],
+ "groups": [
+  9
+ ],
+ "states": {
+  "g9.rows16.ffma.alone": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.rows16.ffma.beside_chain": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.rows16.ex2.alone": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.rows16.ex2.beside_chain": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.handoff.w96": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.handoff.w128": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.handoff.w160": {
+   "file": "core-g9.jsonl",
+   "how": "not run: the correctness pass lost it (crashed: the process exited 2)"
+  },
+  "g9.ld.32x32b.x16.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b4.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b4.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b2.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x16.b4.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x32.b4.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b2.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w4.alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w4.beside": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.sweep.chain_alone": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.16k.sw128.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.32k.sw128.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s2.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s2.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.64k.sw128x4.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.none.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.none.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.sw128x4.s1.shared": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.tile.128k.sw128x4.s1.own": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.resident.n256.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d2.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d3.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d3.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d4.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.d4.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d2.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d3.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d3.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d4.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n128.d4.hbm": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct_ffma.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.direct_ffma.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.lane.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.lane.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.staged.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.staged.w8": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.port.32k.s2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.port.64k.s2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.k128.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.k32.d4.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream.n256.k32.d8.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.resident.n256.k128.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.two_a.n256.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.fed.stream_a2.n256.d2.l2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.layout.own_half": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.layout.full_b_in_cta0": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d2.b16m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d2.b16m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d2.b512m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d2.b512m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d3.b16m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d3.b16m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d3.b512m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d3.b512m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d4.b16m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d4.b16m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d4.b512m.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d4.b512m.a512m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.resident.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.resident.d3": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.stream.d4.beside_sweep": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.pair.resident.d3.beside_sweep": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ts.cp.d2.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ts.cp.d4.a32m": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.cpa.w4.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.cpa.w4.d3": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.cpa.w4.d4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.cpa.resident.d2": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.cpa.resident.d3": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.store.token_staged.w4": {
+   "file": "core-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b4.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.32x32b.x64.b4.w8": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.32x32b.x128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.sweep.three.n64": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.64k.sw128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.128k.sw128": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.tile.128k.s2": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.fed.stream_a2.n256.d3.l2": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.handoff.w200": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x16.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x32.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x64b.x64.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x16.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x32.b2.w4": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.ld.16x128b.x64": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.second_wave.traffic": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.second_wave.a_slab": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.fragment.whole": {
+   "file": "optional-g9.jsonl"
+  },
+  "g9.sweep.max.n32.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.max.n16.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.max.n64.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.three.n32.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  },
+  "g9.sweep.three.n16.w8.alone": {
+   "file": "sweep-g9.jsonl"
+  }
+ }
+}

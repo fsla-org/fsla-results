@@ -1,0 +1,39 @@
+{
+ "format": 2,
+ "key": "c0f9c9e1b5d420957652cb6d",
+ "label": "@warpline//probes/record:b200_intra_check",
+ "ok": true,
+ "output": "20261219T071409Z-805911-99b0f73f/output.json",
+ "parts": [
+  "b200_intra_check/cases.json",
+  "b200_intra_check/check-g7.jsonl",
+  "b200_intra_check/check-g8.jsonl",
+  "b200_intra_check/check-isolated.jsonl",
+  "b200_intra_check/diagnose.log",
+  "b200_intra_check/diagnostics.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "warpline": {
+    "branch": null,
+    "checkout": "warpline",
+    "diff_sha256": null,
+    "git_sha": "c37c746f62f04316e8d987188cfa420f9550121a"
+   }
+  },
+  "device": "NVIDIA B200",
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {}
+ },
+ "run": "20261219T071409Z-805911-99b0f73f",
+ "semantics": {
+  "card": "NVIDIA B200",
+  "locked_mhz": [
+   1500
+  ],
+  "measures": "a card's diagnostic cases by the probe at one locked SM clock",
+  "probe": "probes/sm100a.cu"
+ },
+ "utc": "2026-12-19T07:14:09Z",
+ "wall_s": null
+}

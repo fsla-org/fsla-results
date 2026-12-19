@@ -1,0 +1,24 @@
+{
+ "card": "NVIDIA B200",
+ "commit": "c37c746f62f04316e8d987188cfa420f9550121a",
+ "format": "warpline-diagnostics-recording/1",
+ "label": "@warpline//probes/record:b200_producer_check",
+ "probe": "probes/sm100a.cu",
+ "summaries": {
+  "b200_producer_check": {
+   "card": "NVIDIA B200",
+   "cases": 134,
+   "commit": "c37c746f62f04316e8d987188cfa420f9550121a",
+   "format": "warpline-diagnostics/1",
+   "groups": [
+    9
+   ],
+   "locked_mhz": 1500,
+   "missing": [],
+   "phase": "check",
+   "process_failures": [],
+   "program": "probes/sm100a.cu",
+   "written": 134
+  }
+ }
+}
