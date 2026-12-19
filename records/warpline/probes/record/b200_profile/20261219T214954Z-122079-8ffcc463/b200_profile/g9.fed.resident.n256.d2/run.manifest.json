@@ -1,0 +1,123 @@
+{
+ "format": "warpline-run-manifest/2",
+ "said": [
+  "note: place: 'void probes::pd_fed<256, 2, true>(CUtensorMap_st, CUtensorMap_st, probes::PdFedArgs, unsigned int *, unsigned long long *, unsigned int *, probes::Span *)', the profile's one kernel",
+  "note: no record given: the run's figures are not measured",
+  "note: profiled with Nsight Compute 2026.4.0.0 (build 39012641) (public-release)"
+ ],
+ "places": [
+  {
+   "place": "void probes::pd_fed<256, 2, true>(CUtensorMap_st, CUtensorMap_st, probes::PdFedArgs, unsigned int *, unsigned long long *, unsigned int *, probes::Span *)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 36608,
+     "dram__bytes_write.sum": 22784,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 11279,
+     "l1tex__t_sector_hit_rate.pct": 96.83,
+     "lts__t_sector_hit_rate.pct": 99.72,
+     "lts__t_sectors_srcunit_tex.sum": 604157709,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 599307157,
+     "lts__t_sectors_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 4850552,
+     "sm__cycles_elapsed.avg": 3046696.08,
+     "smsp__issue_active.avg.per_cycle_active": 0.05,
+     "smsp__issue_inst0.avg.pct_of_peak_sustained_active": 95.31,
+     "smsp__warps_active.avg.per_cycle_active": 2,
+     "smsp__warps_eligible.avg.per_cycle_active": 0.05
+    }
+   },
+   "rules": {
+    "global_sectors_excess": {
+     "count": 4243456,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "global accesses ask the L2 for more sectors than their active lanes and access size need: scattered or padded lanes, each extra sector a further L2 request",
+     "fix": "make a warp's lanes touch contiguous words (a lane-major layout, a transposed index, a staging copy through shared memory), drop the lanes that move nothing, then profile again; a gather scattered by design declares its count for its window with the reason",
+     "sites": [
+      {
+       "where": "0x1bf0",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+-0x10], R4: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c00",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+-0xc], R5: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c10",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+-0x8], R6: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c20",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+-0x4], R7: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c30",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64], R8: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c40",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+0x4], R9: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c50",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+0x8], R10: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      },
+      {
+       "where": "0x1c60",
+       "count": 530432,
+       "what": "STG.E desc[UR26][R2.64+0xc], R11: 606208 L2 sectors, 75776 for its lanes, 530432 in excess"
+      }
+     ]
+    },
+    "profiler_verdicts": {
+     "count": 4,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "IssueSlotUtilization",
+       "count": 1,
+       "what": "OPT, estimated speedup 95.31% (local): The scheduler issues an instruction only every 21 cycles on average, indicating severe issue starvation. This workload is heavily underutilized. Check the Launch Statistics section for grid and block size issues, and the Occupancy section for resource limits. Out of the maximum of 16 warps per scheduler, this workload allocates an average of 2.00 active warps per scheduler, but only an average of 0.05 warps were eligible per cycle. Eligible warps are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible warp results in no instruction being issued and the issue slot remains unused. To increase the number of eligible warps, avoid possible load imbalances due to highly different execution durations per warp. Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too."
+      },
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 71.1% (global): On average, each warp of this workload spends 31.8 cycles being stalled waiting for sibling warps at a CTA barrier. A high number of warps waiting at a barrier is commonly caused by diverging code paths before a barrier. This causes some warps to wait a long time until other warps reach the synchronization point. Whenever possible, try to divide up the work into blocks of uniform workloads. If the block size is 512 threads or greater, consider splitting it into smaller groups. This can increase eligible warps without affecting occupancy, unless shared memory becomes a new occupancy limiter. Also, try to identify which barrier instruction causes the most stalls, and optimize the code executed before that synchronization point first. Barriers themselves are cheap when all warps arrive uniformly; most samples accumulate on faster warps waiting for stragglers. In tensor workflows, barrier/group stalls can correspond to expected synchronization phases. This stall type represents about 74.6% of the total average of 42.6 cycles between issuing two instructions."
+      },
+      {
+       "where": "ThreadDivergence",
+       "count": 1,
+       "what": "OPT, estimated speedup 53.29% (local): Instructions are executed in warps, which are groups of 32 threads. Optimal instruction throughput is achieved if all 32 threads of a warp execute the same instruction. The chosen launch configuration, early thread completion, and divergent flow control can significantly lower the number of active threads in a warp per cycle. This workload achieves an average of 15.0 threads being active per cycle. This is further reduced to 14.9 threads per warp due to predication. The compiler may use predication to avoid an actual branch. Instead, all instructions are scheduled, but a per-thread condition code or predicate controls which threads execute the instructions. Try to avoid different execution paths within a warp when possible."
+      },
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 86.82% (global): This workload has uncoalesced global accesses resulting in a total of 4243456 excessive sectors (87% of the total 4850848 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      }
+     ]
+    },
+    "shared_wavefronts_excess": {
+     "count": 0,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "shared-memory accesses take more wavefronts than their conflict-free count: bank conflicts or misaligned wide accesses, each extra wavefront a further pass of the memory pipe",
+     "fix": "change the shared layout so the lanes of a warp touch distinct banks (padding, a swizzle, a wider access per lane), then profile again",
+     "sites": []
+    }
+   }
+  }
+ ]
+}

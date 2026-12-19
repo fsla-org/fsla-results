@@ -1,0 +1,283 @@
+{
+ "format": "warpline-run-manifest/2",
+ "said": [
+  "note: place: 'void probes::intra_pipe<true, true, 72, 2, true, 0>(CUtensorMap_st, CUtensorMap_st, probes::PipeArgs, unsigned int *, unsigned long long *, unsigned long long *, unsigned int *, probes::Span *)', the profile's one kernel",
+  "note: no record given: the run's figures are not measured",
+  "note: profiled with Nsight Compute 2026.4.0.0 (build 39012641) (public-release)"
+ ],
+ "places": [
+  {
+   "place": "void probes::intra_pipe<true, true, 72, 2, true, 0>(CUtensorMap_st, CUtensorMap_st, probes::PipeArgs, unsigned int *, unsigned long long *, unsigned long long *, unsigned int *, probes::Span *)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 100338944,
+     "dram__bytes_write.sum": 58344192,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 287435,
+     "l1tex__t_sector_hit_rate.pct": 90.71,
+     "lts__t_sector_hit_rate.pct": 94.97,
+     "lts__t_sectors_srcunit_tex.sum": 204485240,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 194286264,
+     "lts__t_sectors_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 10198976,
+     "sm__cycles_elapsed.avg": 1326619.42,
+     "smsp__issue_active.avg.per_cycle_active": 0.07,
+     "smsp__issue_inst0.avg.pct_of_peak_sustained_active": 92.77,
+     "smsp__warps_active.avg.per_cycle_active": 4,
+     "smsp__warps_eligible.avg.per_cycle_active": 0.07
+    }
+   },
+   "rules": {
+    "global_sectors_excess": {
+     "count": 13033472,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "global accesses ask the L2 for more sectors than their active lanes and access size need: scattered or padded lanes, each extra sector a further L2 request",
+     "fix": "make a warp's lanes touch contiguous words (a lane-major layout, a transposed index, a staging copy through shared memory), drop the lanes that move nothing, then profile again; a gather scattered by design declares its count for its window with the reason",
+     "sites": [
+      {
+       "where": "0x14f0",
+       "count": 142080,
+       "what": "LDG.E.U8 R31, desc[UR40][R18.64+0x8]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1540",
+       "count": 142080,
+       "what": "LDG.E.U8 R46, desc[UR40][R18.64+0x9]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1580",
+       "count": 142080,
+       "what": "LDG.E.U8 R44, desc[UR40][R18.64+0xa]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1600",
+       "count": 142080,
+       "what": "LDG.E.U8 R18, desc[UR40][R18.64+0xb]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1630",
+       "count": 142080,
+       "what": "LDG.E.U8 R30, desc[UR40][R14.64+0x400]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x16a0",
+       "count": 142080,
+       "what": "LDG.E.U8 R26, desc[UR40][R16.64+0xc]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x16d0",
+       "count": 142080,
+       "what": "LDG.E.U8 R38, desc[UR40][R6.64+0x1]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x16f0",
+       "count": 142080,
+       "what": "LDG.E.U8 R25, desc[UR40][R6.64]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1700",
+       "count": 142080,
+       "what": "LDG.E.U8 R49, desc[UR40][R16.64+0xd]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1710",
+       "count": 142080,
+       "what": "LDG.E.U8 R47, desc[UR40][R14.64+0x401]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1720",
+       "count": 142080,
+       "what": "LDG.E.U8 R24, desc[UR40][R12.64+0x404]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1730",
+       "count": 142080,
+       "what": "LDG.E.U8 R45, desc[UR40][R12.64+0x405]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1740",
+       "count": 142080,
+       "what": "LDG.E.U8 R27, desc[UR40][R10.64+0x408]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1750",
+       "count": 142080,
+       "what": "LDG.E.U8 R42, desc[UR40][R10.64+0x409]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1760",
+       "count": 142080,
+       "what": "LDG.E.U8 R28, desc[UR40][R8.64+0x40c]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1770",
+       "count": 142080,
+       "what": "LDG.E.U8 R39, desc[UR40][R8.64+0x40d]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1780",
+       "count": 142080,
+       "what": "LDG.E.U8 R29, desc[UR40][R4.64+0x4]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1790",
+       "count": 142080,
+       "what": "LDG.E.U8 R36, desc[UR40][R4.64+0x5]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17a0",
+       "count": 142080,
+       "what": "LDG.E.U8 R43, desc[UR40][R16.64+0xe]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17b0",
+       "count": 142080,
+       "what": "LDG.E.U8 R41, desc[UR40][R14.64+0x402]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17c0",
+       "count": 142080,
+       "what": "LDG.E.U8 R40, desc[UR40][R12.64+0x406]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17d0",
+       "count": 142080,
+       "what": "LDG.E.U8 R35, desc[UR40][R10.64+0x40a]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17e0",
+       "count": 142080,
+       "what": "LDG.E.U8 R34, desc[UR40][R8.64+0x40e]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x17f0",
+       "count": 142080,
+       "what": "LDG.E.U8 R33, desc[UR40][R6.64+0x2]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1800",
+       "count": 142080,
+       "what": "LDG.E.U8 R32, desc[UR40][R4.64+0x6]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1810",
+       "count": 142080,
+       "what": "LDG.E.U8 R16, desc[UR40][R16.64+0xf]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1820",
+       "count": 142080,
+       "what": "LDG.E.U8 R14, desc[UR40][R14.64+0x403]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1830",
+       "count": 142080,
+       "what": "LDG.E.U8 R12, desc[UR40][R12.64+0x407]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1840",
+       "count": 142080,
+       "what": "LDG.E.U8 R48, desc[UR40][R10.64+0x40b]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1850",
+       "count": 142080,
+       "what": "LDG.E.U8 R50, desc[UR40][R8.64+0x40f]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1860",
+       "count": 142080,
+       "what": "LDG.E.U8 R51, desc[UR40][R6.64+0x3]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x1870",
+       "count": 142080,
+       "what": "LDG.E.U8 R52, desc[UR40][R4.64+0x7]: 151552 L2 sectors, 9472 for its lanes, 142080 in excess"
+      },
+      {
+       "where": "0x4670",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+-0x10], R4: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x4680",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+-0xc], R5: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x4690",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+-0x8], R6: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x46a0",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+-0x4], R7: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x46b0",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64], R8: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x46c0",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+0x4], R9: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x46d0",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+0x8], R10: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      },
+      {
+       "where": "0x46e0",
+       "count": 1060864,
+       "what": "STG.E desc[UR40][R14.64+0xc], R11: 1212416 L2 sectors, 151552 for its lanes, 1060864 in excess"
+      }
+     ]
+    },
+    "profiler_verdicts": {
+     "count": 4,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "IssueSlotUtilization",
+       "count": 1,
+       "what": "OPT, estimated speedup 92.77% (local): The scheduler issues an instruction only every 14 cycles on average, indicating severe issue starvation. This workload is heavily underutilized. Check the Launch Statistics section for grid and block size issues, and the Occupancy section for resource limits. Out of the maximum of 16 warps per scheduler, this workload allocates an average of 4.00 active warps per scheduler, but only an average of 0.07 warps were eligible per cycle. Eligible warps are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible warp results in no instruction being issued and the issue slot remains unused. To increase the number of eligible warps, avoid possible load imbalances due to highly different execution durations per warp. Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too."
+      },
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 78.49% (global): On average, each warp of this workload spends 46.8 cycles being stalled waiting for sibling warps at a CTA barrier. A high number of warps waiting at a barrier is commonly caused by diverging code paths before a barrier. This causes some warps to wait a long time until other warps reach the synchronization point. Whenever possible, try to divide up the work into blocks of uniform workloads. If the block size is 512 threads or greater, consider splitting it into smaller groups. This can increase eligible warps without affecting occupancy, unless shared memory becomes a new occupancy limiter. Also, try to identify which barrier instruction causes the most stalls, and optimize the code executed before that synchronization point first. Barriers themselves are cheap when all warps arrive uniformly; most samples accumulate on faster warps waiting for stragglers. In tensor workflows, barrier/group stalls can correspond to expected synchronization phases. This stall type represents about 84.6% of the total average of 55.4 cycles between issuing two instructions."
+      },
+      {
+       "where": "ThreadDivergence",
+       "count": 1,
+       "what": "OPT, estimated speedup 38.77% (local): Instructions are executed in warps, which are groups of 32 threads. Optimal instruction throughput is achieved if all 32 threads of a warp execute the same instruction. The chosen launch configuration, early thread completion, and divergent flow control can significantly lower the number of active threads in a warp per cycle. This workload achieves an average of 19.7 threads being active per cycle. This is further reduced to 19.6 threads per warp due to predication. The compiler may use predication to avoid an actual branch. Instead, all instructions are scheduled, but a per-thread condition code or predicate controls which threads execute the instructions. Try to avoid different execution paths within a warp when possible."
+      },
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 79.43% (global): This workload has uncoalesced global accesses resulting in a total of 13033472 excessive sectors (84% of the total 15584620 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      }
+     ]
+    },
+    "shared_wavefronts_excess": {
+     "count": 0,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "shared-memory accesses take more wavefronts than their conflict-free count: bank conflicts or misaligned wide accesses, each extra wavefront a further pass of the memory pipe",
+     "fix": "change the shared layout so the lanes of a warp touch distinct banks (padding, a swizzle, a wider access per lane), then profile again",
+     "sites": []
+    }
+   }
+  }
+ ]
+}

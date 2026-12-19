@@ -1,0 +1,99 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "profile",
+ "program": "sm100a.bin",
+ "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+ "card": "NVIDIA B200",
+ "locked_mhz": 1500,
+ "cases": 27,
+ "written": 27,
+ "missing": [],
+ "process_failures": [],
+ "profile": [
+  "SourceCounters,SchedulerStats,WarpStateStats,clock-control=none,cache-control=none",
+  "sm__cycles_elapsed.avg,lts__t_sectors_srcunit_tex.sum,lts__t_sectors_srcunit_tex_op_read.sum,lts__t_sectors_srcunit_tex_op_write.sum,lts__t_sectors_srcunit_tex_op_red.sum,lts__t_sector_hit_rate.pct,l1tex__t_sector_hit_rate.pct,dram__bytes_read.sum,dram__bytes_write.sum,l1tex__data_pipe_lsu_wavefronts_mem_shared.sum,smsp__warps_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active,smsp__issue_active.avg.per_cycle_active,smsp__issue_inst0.avg.pct_of_peak_sustained_active"
+ ],
+ "states": {
+  "g8.shfl.bfly.idle.t0": {
+   "dir": "g8.shfl.bfly.idle.t0"
+  },
+  "g8.shfl.bfly.arith.t4": {
+   "dir": "g8.shfl.bfly.arith.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.scattered.l2.t4"
+  },
+  "g8.shfl.bfly.cp.async.ca.16.adjacent.l2.t4": {
+   "dir": "g8.shfl.bfly.cp.async.ca.16.adjacent.l2.t4"
+  },
+  "g8.shfl.bfly.cp.async.ca.16.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.cp.async.ca.16.scattered.l2.t4"
+  },
+  "g8.lds.chase.cp.async.cg.16.adjacent.l2.t4": {
+   "dir": "g8.lds.chase.cp.async.cg.16.adjacent.l2.t4"
+  },
+  "g8.lds.chase.cp.async.cg.16.scattered.l2.t4": {
+   "dir": "g8.lds.chase.cp.async.cg.16.scattered.l2.t4"
+  },
+  "g8.lds.chase.cp.async.ca.16.adjacent.l2.t4": {
+   "dir": "g8.lds.chase.cp.async.ca.16.adjacent.l2.t4"
+  },
+  "g8.lds.chase.cp.async.ca.16.scattered.l2.t4": {
+   "dir": "g8.lds.chase.cp.async.ca.16.scattered.l2.t4"
+  },
+  "g8.shfl.bfly.gather4.16.adjacent.l2.t4": {
+   "dir": "g8.shfl.bfly.gather4.16.adjacent.l2.t4"
+  },
+  "g8.shfl.bfly.gather4.16.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.gather4.16.scattered.l2.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.remote.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.remote.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.scattered.l2.remote.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.scattered.l2.remote.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.paced25.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.adjacent.l2.paced25.t4"
+  },
+  "g8.shfl.bfly.cp.async.cg.16.scattered.l2.paced25.t4": {
+   "dir": "g8.shfl.bfly.cp.async.cg.16.scattered.l2.paced25.t4"
+  },
+  "g8.shfl.bfly.cp.async.ca.4.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.cp.async.ca.4.scattered.l2.t4"
+  },
+  "g8.shfl.bfly.ldg.4.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.ldg.4.scattered.l2.t4"
+  },
+  "g8.shfl.bfly.redg.f32x2.scattered.l2.t4": {
+   "dir": "g8.shfl.bfly.redg.f32x2.scattered.l2.t4"
+  },
+  "g9.store.direct.w4": {
+   "dir": "g9.store.direct.w4"
+  },
+  "g9.store.lane.w4": {
+   "dir": "g9.store.lane.w4"
+  },
+  "g9.store.token_staged.w4": {
+   "dir": "g9.store.token_staged.w4"
+  },
+  "g9.fed.resident.n256.d2": {
+   "dir": "g9.fed.resident.n256.d2"
+  },
+  "g9.fed.stream.n256.d4.l2": {
+   "dir": "g9.fed.stream.n256.d4.l2"
+  },
+  "g9.fed.port.64k.s2": {
+   "dir": "g9.fed.port.64k.s2"
+  },
+  "g7.pipe.ss.staged.n72.s2.own": {
+   "dir": "g7.pipe.ss.staged.n72.s2.own"
+  },
+  "g7.pipe.ts.staged.n72.s2.own": {
+   "dir": "g7.pipe.ts.staged.n72.s2.own"
+  }
+ }
+}

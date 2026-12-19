@@ -1,0 +1,25 @@
+{
+ "card": "NVIDIA B200",
+ "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+ "format": "warpline-diagnostics-recording/1",
+ "label": "@warpline//probes/record:b200_profile",
+ "probe": "sm100a.bin",
+ "summaries": {
+  "b200_profile": {
+   "card": "NVIDIA B200",
+   "cases": 27,
+   "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+   "format": "warpline-diagnostics/1",
+   "locked_mhz": 1500,
+   "missing": [],
+   "phase": "profile",
+   "process_failures": [],
+   "profile": [
+    "SourceCounters,SchedulerStats,WarpStateStats,clock-control=none,cache-control=none",
+    "sm__cycles_elapsed.avg,lts__t_sectors_srcunit_tex.sum,lts__t_sectors_srcunit_tex_op_read.sum,lts__t_sectors_srcunit_tex_op_write.sum,lts__t_sectors_srcunit_tex_op_red.sum,lts__t_sector_hit_rate.pct,l1tex__t_sector_hit_rate.pct,dram__bytes_read.sum,dram__bytes_write.sum,l1tex__data_pipe_lsu_wavefronts_mem_shared.sum,smsp__warps_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active,smsp__issue_active.avg.per_cycle_active,smsp__issue_inst0.avg.pct_of_peak_sustained_active"
+   ],
+   "program": "sm100a.bin",
+   "written": 27
+  }
+ }
+}
