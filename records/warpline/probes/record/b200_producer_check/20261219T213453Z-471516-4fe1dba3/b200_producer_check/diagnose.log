@@ -1,0 +1,136 @@
+diagnose: 1 case(s) from g9.fed.resident.n256.d2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d2.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d2.hbm, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d3.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d3.hbm, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d4.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.d4.hbm, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d2.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d2.hbm, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d3.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d3.hbm, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d4.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n128.d4.hbm, 61 s
+diagnose: 1 case(s) from g9.store.staged.w4, 61 s
+diagnose: 1 case(s) from g9.store.staged.w8, 61 s
+diagnose: 1 case(s) from g9.fed.port.32k.s2, 61 s
+diagnose: 1 case(s) from g9.fed.port.64k.s2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k128.d2.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k32.d4.l2, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k32.d8.l2, 61 s
+diagnose: 1 case(s) from g9.fed.resident.n256.k128.d2, 61 s
+diagnose: 1 case(s) from g9.fed.two_a.n256.d2, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d2.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d2.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d2.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d2.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d3.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d3.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d3.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k64.d3.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k96.d2.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k96.d2.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k96.d2.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n256.k96.d2.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d2.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d2.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d2.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d2.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d3.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d3.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d3.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k64.d3.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k96.d2.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k96.d2.a32m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k96.d2.a512m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.two_a_stream.n192.k96.d2.a512m.b512m, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k64.d2.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k64.d3.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.stream.n256.k64.d4.a32m.b16m, 61 s
+diagnose: 1 case(s) from g9.fed.resident.n256.k64.d3, 61 s
+diagnose: 1 case(s) from g9.fed.resident.n256.k64.d4, 61 s
+diagnose: 1 case(s) from g9.fed.stream_a2.n256.d2.l2, 61 s
+diagnose: 1 case(s) from g9.pair.layout.own_half, 61 s
+diagnose: 1 case(s) from g9.pair.layout.full_b_in_cta0, 61 s
+diagnose: 1 case(s) from g9.pair.stream.d2.b16m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d2.b16m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d2.b512m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d2.b512m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d3.b16m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d3.b16m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d3.b512m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d3.b512m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d4.b16m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d4.b16m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d4.b512m.a32m, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d4.b512m.a512m, 62 s
+diagnose: 1 case(s) from g9.pair.resident.d2, 62 s
+diagnose: 1 case(s) from g9.pair.resident.d3, 62 s
+diagnose: 1 case(s) from g9.pair.stream.d4.beside_sweep, 62 s
+diagnose: 1 case(s) from g9.pair.resident.d3.beside_sweep, 62 s
+diagnose: 1 case(s) from g9.ts.cp.d2.a32m, 62 s
+diagnose: 1 case(s) from g9.ts.cp.d4.a32m, 62 s
+diagnose: 1 case(s) from g9.ts.cp.d4.a512m, 62 s
+diagnose: 1 case(s) from g9.ts.cp.two_n224.b4.a32m, 62 s
+diagnose: 1 case(s) from g9.ts.cp.two_n224.b6.a32m, 62 s
+diagnose: 1 case(s) from g9.cpa.w4.d2, 62 s
+diagnose: 1 case(s) from g9.cpa.w4.d3, 62 s
+diagnose: 1 case(s) from g9.cpa.w4.d4, 62 s
+diagnose: 1 case(s) from g9.cpa.resident.d2, 62 s
+diagnose: 1 case(s) from g9.cpa.resident.d3, 62 s
+diagnose: 1 case(s) from g9.rows16.ffma.alone, 61 s
+diagnose: 1 case(s) from g9.rows16.ffma.beside_chain, 61 s
+diagnose: 1 case(s) from g9.rows16.ex2.alone, 61 s
+diagnose: 1 case(s) from g9.rows16.ex2.beside_chain, 61 s
+diagnose: 1 case(s) from g9.rows16.ffma.alone.w4, 61 s
+diagnose: 1 case(s) from g9.rows16.ffma.beside_chain.w4, 61 s
+diagnose: 1 case(s) from g9.rows16.ex2.alone.w4, 61 s
+diagnose: 1 case(s) from g9.rows16.ex2.beside_chain.w4, 61 s
+diagnose: 1 case(s) from g9.handoff.w96, 61 s
+diagnose: 1 case(s) from g9.handoff.w128, 61 s
+diagnose: 1 case(s) from g9.handoff.w160, 61 s
+diagnose: 1 case(s) from g9.handoff.w200, 61 s
+diagnose: 1 case(s) from g9.handoff.w96.w4, 61 s
+diagnose: 1 case(s) from g9.handoff.w128.w4, 61 s
+diagnose: 1 case(s) from g9.handoff.w160.w4, 61 s
+diagnose: 1 case(s) from g9.handoff.w200.w4, 61 s
+diagnose: 1 case(s) from g9.store.token_staged.w4, 61 s
+diagnose: 1 case(s) from g9.ld.16x64b.x16.b2.w4, 61 s
+diagnose: 1 case(s) from g9.ld.16x64b.x32.b2.w4, 61 s
+diagnose: 1 case(s) from g9.ld.16x64b.x64.b2.w4, 61 s
+diagnose: 1 case(s) from g9.ld.16x128b.x16.b2.w4, 61 s
+diagnose: 1 case(s) from g9.ld.16x128b.x32.b2.w4, 61 s
+diagnose: 1 case(s) from g9.traffic.b4.sw4.r3000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b4.sw4.r3000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b4.sw4.r5000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b4.sw4.r5000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b4.sw8.r3000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b4.sw8.r3000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b4.sw8.r5000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b4.sw8.r5000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b6.sw4.r3000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b6.sw4.r3000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b6.sw4.r5000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b6.sw4.r5000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b6.sw8.r3000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b6.sw8.r3000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 1 case(s) from g9.traffic.b6.sw8.r5000, 63 s
+diagnose: crashed: the process exited 2
+case g9.traffic.b6.sw8.r5000
+cudaGetLastError(): too many resources requested for launch
+diagnose: 72 case(s) from g9.ld.32x32b.x16.b2.w4, 106 s
+diagnose: check done in 76 s
