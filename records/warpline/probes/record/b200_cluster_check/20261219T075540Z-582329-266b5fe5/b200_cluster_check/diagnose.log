@@ -1,0 +1,634 @@
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b64.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b64.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.b64.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v2.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v2.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v2.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v4.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v4.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.shared::cluster.v4.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b64.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b64.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.b64.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v2.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v2.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v2.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v4.b32.c2, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v4.b32.c8, 61 s
+diagnose: 1 case(s) from g10.prim.st.async.v4.b32.c16, 61 s
+diagnose: 1 case(s) from g10.prim.cp.async.bulk.shared::cluster.c2, 61 s
+diagnose: 1 case(s) from g10.prim.cp.async.bulk.shared::cluster.c8, 61 s
+diagnose: 1 case(s) from g10.prim.cp.async.bulk.shared::cluster.c16, 61 s
+diagnose: 1 case(s) from g10.push.c2.plain.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.plain.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.plain.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.plain.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.plain.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.plain.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.async.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.async.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.async.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.async.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c4.async.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r32.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r128.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r16.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d2.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d2.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d2.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d4.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d4.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d4.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d2.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d2.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d2.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d4.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d4.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d4.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d2.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d2.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d2.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d4.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d4.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r64.d4.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d2.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d2.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d2.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d4.ordered.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d4.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r64.d4.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.converge.w4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.spread.w4, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r64.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r64.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c2.plain.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r64.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r64.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c2.async.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r64.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r64.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w1, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w8, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link1, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link2, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link3, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link4, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link5, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link6, 63 s
+diagnose: 1 case(s) from g10.push.c8.plain.r512.d1.ordered.w4.link7, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link1, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link2, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link3, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link4, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link5, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link6, 63 s
+diagnose: 1 case(s) from g10.push.c8.async.r512.d1.ordered.w4.link7, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link1, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link2, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link3, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link4, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link5, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link6, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link7, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link8, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link9, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link10, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link11, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link12, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link13, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link14, 63 s
+diagnose: 1 case(s) from g10.push.c16.plain.r512.d1.ordered.w4.link15, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link1, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link2, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link3, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link4, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link5, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link6, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link7, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link8, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link9, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link10, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link11, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link12, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link13, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link14, 63 s
+diagnose: 1 case(s) from g10.push.c16.async.r512.d1.ordered.w4.link15, 63 s
+diagnose: 1 case(s) from g10.piece.c2.plain, 61 s
+diagnose: 1 case(s) from g10.piece.c2.async, 61 s
+diagnose: 1 case(s) from g10.piece.c4.plain, 61 s
+diagnose: 1 case(s) from g10.piece.c4.async, 61 s
+diagnose: 1 case(s) from g10.piece.c8.plain, 61 s
+diagnose: 1 case(s) from g10.piece.c8.async, 61 s
+diagnose: 1 case(s) from g10.piece.c16.plain, 61 s
+diagnose: 1 case(s) from g10.piece.c16.async, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c2.w1, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c2.w16, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_latency.c2, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c2.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c2.w16, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c2.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c2.w16, 61 s
+diagnose: 1 case(s) from g10.hand.expect_landed.c2, 61 s
+diagnose: 1 case(s) from g10.hand.expect_later.c2, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c8.w1, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c8.w16, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_latency.c8, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c8.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c8.w16, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c8.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c8.w16, 61 s
+diagnose: 1 case(s) from g10.hand.expect_landed.c8, 61 s
+diagnose: 1 case(s) from g10.hand.expect_later.c8, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c16.w1, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_rate.c16.w16, 61 s
+diagnose: 1 case(s) from g10.hand.arrive_latency.c16, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c16.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_release.c16.w16, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c16.w1, 61 s
+diagnose: 1 case(s) from g10.hand.fence_acq_rel.c16.w16, 61 s
+diagnose: 1 case(s) from g10.hand.expect_landed.c16, 61 s
+diagnose: 1 case(s) from g10.hand.expect_later.c16, 61 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.bfly.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.lds.chase.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap0.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap8.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.shfl.idx_pair.gap24.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.cp.async.cg.16.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.tcgen05.st.16x256b.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c16.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r64.d2.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r64.d2.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c8.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c2.r512.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c2.r512.d1.async, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c2.r16.d1.plain, 72 s
+diagnose: 1 case(s) from g10.obs.mma.m64n72k16.d32.c2.r16.d1.async, 72 s
+diagnose: 1 case(s) from g10.recv.chase.c8.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.chase.c8.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.chase.c8.r64.plain, 66 s
+diagnose: 1 case(s) from g10.recv.chase.c8.r64.async, 66 s
+diagnose: 1 case(s) from g10.recv.chase.c16.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.chase.c16.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c8.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c8.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c8.r64.plain, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c8.r64.async, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c16.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.cp_async.c16.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c8.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c8.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c8.r64.plain, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c8.r64.async, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c16.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.stores.c16.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c8.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c8.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c8.r64.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c8.r64.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c16.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_resident.c16.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c8.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c8.r512.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c8.r64.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c8.r64.async, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c16.r512.plain, 66 s
+diagnose: 1 case(s) from g10.recv.mma_landed.c16.r512.async, 66 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk2304.receiver_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk2304.sender_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk4608.receiver_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk4608.sender_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk9216.receiver_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c8.chunk9216.sender_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c16.chunk2304.receiver_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c16.chunk2304.sender_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c16.chunk4608.receiver_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.c16.chunk4608.sender_barrier, 63 s
+diagnose: 1 case(s) from g10.bulk.obs.shfl.bfly.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.lds.chase.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.shfl.idx_pair.gap0.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.shfl.idx_pair.gap8.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.shfl.idx_pair.gap24.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.cp.async.cg.16.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.tcgen05.st.16x256b.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.obs.mma.m64n72k16.d32.c8.chunk9216, 72 s
+diagnose: 1 case(s) from g10.bulk.recv.chase.c8.chunk2304, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.chase.c8.chunk9216, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.cp_async.c8.chunk2304, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.cp_async.c8.chunk9216, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.stores.c8.chunk2304, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.stores.c8.chunk9216, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.mma_resident.c8.chunk2304, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.mma_resident.c8.chunk9216, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.mma_landed.c8.chunk2304, 66 s
+diagnose: 1 case(s) from g10.bulk.recv.mma_landed.c8.chunk9216, 66 s
+diagnose: 1 case(s) from g10.roll.g4.c16.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c16.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c16.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c16.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c16.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c16.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c8.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c8.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c8.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c8.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c8.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c8.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c4.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c4.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c4.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c4.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c4.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c4.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c2.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c2.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g4.c2.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g4.c2.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g4.c2.two_images.async, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c16.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c16.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c16.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c16.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c16.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c16.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c8.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c8.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c8.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c8.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c8.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c8.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c4.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c4.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c4.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c4.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c4.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c4.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c2.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c2.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c2.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g2.c2.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g2.c2.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g2.c2.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c16.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c16.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c16.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c16.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c16.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c16.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c8.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c8.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c8.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c8.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c8.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c8.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c4.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c4.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c4.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c4.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c4.two_images.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c4.two_images.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c2.in_place.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c2.in_place.async, 100 s
+diagnose: crashed: the process exited 2
+case g10.roll.g1.c2.in_place.async
+cudaDeviceSynchronize(): misaligned address
+diagnose: 1 case(s) from g10.roll.g1.c2.two_images.plain, 100 s
+diagnose: 1 case(s) from g10.roll.g1.c2.two_images.async, 100 s
+diagnose: 1 case(s) from g10.roll.g4.control.in_place, 80 s
+diagnose: 1 case(s) from g10.roll.g4.control.two_images, 80 s
+diagnose: 1 case(s) from g10.roll.g2.control.in_place, 80 s
+diagnose: 1 case(s) from g10.roll.g2.control.two_images, 80 s
+diagnose: 1 case(s) from g10.roll.g1.control.in_place, 80 s
+diagnose: 1 case(s) from g10.roll.g1.control.two_images, 80 s
+diagnose: 1 case(s) from g10.image.layout.mn_major, 62 s
+diagnose: 1 case(s) from g10.global.bulk_store, 66 s
+diagnose: 1 case(s) from g10.global.st_global, 66 s
+diagnose: 1 case(s) from g10.grid.c8x1.n16, 62 s
+diagnose: 1 case(s) from g10.grid.c8x1.n18, 62 s
+diagnose: 1 case(s) from g10.grid.c16x1.n8, 62 s
+diagnose: 1 case(s) from g10.grid.c16x1.n9, 62 s
+diagnose: 1 case(s) from g10.grid.c4x4.n8, 62 s
+diagnose: 1 case(s) from g10.grid.c4x4.n9, 62 s
+diagnose: 1 case(s) from g10.grid.c16x1.n8.no_opt_in, 62 s
+diagnose: 1 case(s) from g10.mix.step30.red32.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red32.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red32.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red32.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red64.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red64.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red64.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red64.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red128.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red128.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red128.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red128.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red256.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red256.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red256.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red256.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red_flat.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red_flat.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step30.red_flat.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step30.red_flat.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red32.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red32.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red32.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red32.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red64.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red64.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red64.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red64.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red128.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red128.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red128.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red128.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red256.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red256.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red256.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red256.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red_flat.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red_flat.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step50.red_flat.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step50.red_flat.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red32.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red32.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red32.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red32.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red64.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red64.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red64.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red64.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red128.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red128.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red128.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red128.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red256.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red256.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red256.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red256.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red_flat.x4, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red_flat.x4
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 1 case(s) from g10.mix.step100.red_flat.x32, 68 s
+diagnose: crashed: the process exited 2
+case g10.mix.step100.red_flat.x32
+cudaDeviceSynchronize(): an illegal memory access was encountered
+diagnose: 66 case(s) from g10.push.c16.plain.r32.d1.ordered.w4, 86 s
+diagnose: check done in 474 s
