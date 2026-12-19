@@ -1,0 +1,109 @@
+{
+ "format": "warpline-run-manifest/2",
+ "said": [
+  "note: place: 'void probes::obs_kernel<0, 2, 2>(CUtensorMap_st, int, int, int, int, int, int, long long, int, unsigned char *, unsigned int *, unsigned long long *, int *, unsigned long long *, probes::Span *)', the profile's one kernel",
+  "note: no record given: the run's figures are not measured",
+  "note: profiled with Nsight Compute 2026.4.0.0 (build 39012641) (public-release)"
+ ],
+ "places": [
+  {
+   "place": "void probes::obs_kernel<0, 2, 2>(CUtensorMap_st, int, int, int, int, int, int, long long, int, unsigned char *, unsigned int *, unsigned long long *, int *, unsigned long long *, probes::Span *)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 71286016,
+     "dram__bytes_write.sum": 26335744,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 15832256,
+     "l1tex__t_sector_hit_rate.pct": 0,
+     "lts__t_sector_hit_rate.pct": 98.71,
+     "lts__t_sectors_srcunit_tex.sum": 261336151,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 261329932,
+     "lts__t_sectors_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 6182,
+     "sm__cycles_elapsed.avg": 2007793.5,
+     "smsp__issue_active.avg.per_cycle_active": 0.15,
+     "smsp__issue_inst0.avg.pct_of_peak_sustained_active": 85.34,
+     "smsp__warps_active.avg.per_cycle_active": 4,
+     "smsp__warps_eligible.avg.per_cycle_active": 0.15
+    }
+   },
+   "rules": {
+    "global_sectors_excess": {
+     "count": 4736,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "global accesses ask the L2 for more sectors than their active lanes and access size need: scattered or padded lanes, each extra sector a further L2 request",
+     "fix": "make a warp's lanes touch contiguous words (a lane-major layout, a transposed index, a staging copy through shared memory), drop the lanes that move nothing, then profile again; a gather scattered by design declares its count for its window with the reason",
+     "sites": [
+      {
+       "where": "0x0860",
+       "count": 592,
+       "what": "STG.E desc[UR8][R4.64], R15: 1184 L2 sectors, 592 for its lanes, 592 in excess"
+      },
+      {
+       "where": "0x0870",
+       "count": 592,
+       "what": "STG.E desc[UR8][R4.64+0x4], R0: 1184 L2 sectors, 592 for its lanes, 592 in excess"
+      },
+      {
+       "where": "0x1280",
+       "count": 1776,
+       "what": "STG.E desc[UR8][R10.64], R29: 3552 L2 sectors, 1776 for its lanes, 1776 in excess"
+      },
+      {
+       "where": "0x1290",
+       "count": 1776,
+       "what": "STG.E desc[UR8][R10.64+0x4], R27: 3552 L2 sectors, 1776 for its lanes, 1776 in excess"
+      }
+     ]
+    },
+    "profiler_verdicts": {
+     "count": 4,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "IssueSlotUtilization",
+       "count": 1,
+       "what": "OPT, estimated speedup 85.34% (local): The scheduler issues an instruction only every 7 cycles on average, indicating severe issue starvation. This workload is heavily underutilized. Check the Launch Statistics section for grid and block size issues, and the Occupancy section for resource limits. Out of the maximum of 16 warps per scheduler, this workload allocates an average of 4.00 active warps per scheduler, but only an average of 0.15 warps were eligible per cycle. Eligible warps are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible warp results in no instruction being issued and the issue slot remains unused. To increase the number of eligible warps, avoid possible load imbalances due to highly different execution durations per warp. Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too."
+      },
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 63.99% (global): On average, each warp of this workload spends 20.5 cycles being stalled waiting for sibling warps at a CTA barrier. A high number of warps waiting at a barrier is commonly caused by diverging code paths before a barrier. This causes some warps to wait a long time until other warps reach the synchronization point. Whenever possible, try to divide up the work into blocks of uniform workloads. If the block size is 512 threads or greater, consider splitting it into smaller groups. This can increase eligible warps without affecting occupancy, unless shared memory becomes a new occupancy limiter. Also, try to identify which barrier instruction causes the most stalls, and optimize the code executed before that synchronization point first. Barriers themselves are cheap when all warps arrive uniformly; most samples accumulate on faster warps waiting for stragglers. In tensor workflows, barrier/group stalls can correspond to expected synchronization phases. This stall type represents about 75.0% of the total average of 27.3 cycles between issuing two instructions."
+      },
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 0.00958% (global): This workload has uncoalesced global accesses resulting in a total of 4736 excessive sectors (0% of the total 45137350 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      },
+      {
+       "where": "UncoalescedSharedAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 0.01182% (global): This workload has uncoalesced shared accesses resulting in a total of 1332 excessive wavefronts (0% of the total 11200817 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations. The CUDA Best Practices Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c-ab) has an example on optimizing shared memory accesses."
+      }
+     ]
+    },
+    "shared_wavefronts_excess": {
+     "count": 1332,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "shared-memory accesses take more wavefronts than their conflict-free count: bank conflicts or misaligned wide accesses, each extra wavefront a further pass of the memory pipe",
+     "fix": "change the shared layout so the lanes of a warp touch distinct banks (padding, a swizzle, a wider access per lane), then profile again",
+     "sites": [
+      {
+       "where": "0x11e0",
+       "count": 1332,
+       "what": "LDS R29, [R29+-0x7200]: 1776 wavefronts, 444 without conflicts, 1332 in excess"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

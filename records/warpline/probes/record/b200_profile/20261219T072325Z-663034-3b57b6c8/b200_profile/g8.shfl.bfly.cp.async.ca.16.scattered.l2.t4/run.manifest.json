@@ -1,0 +1,189 @@
+{
+ "format": "warpline-run-manifest/2",
+ "said": [
+  "note: place: 'void probes::obs_kernel<0, 3, 0>(CUtensorMap_st, int, int, int, int, int, int, long long, int, unsigned char *, unsigned int *, unsigned long long *, int *, unsigned long long *, probes::Span *)', the profile's one kernel",
+  "note: no record given: the run's figures are not measured",
+  "note: profiled with Nsight Compute 2026.4.0.0 (build 39012641) (public-release)"
+ ],
+ "places": [
+  {
+   "place": "void probes::obs_kernel<0, 3, 0>(CUtensorMap_st, int, int, int, int, int, int, long long, int, unsigned char *, unsigned int *, unsigned long long *, int *, unsigned long long *, probes::Span *)",
+   "kernel": true,
+   "figures": {
+    "counters": {
+     "dram__bytes_read.sum": 1728667648,
+     "dram__bytes_write.sum": 3868928,
+     "l1tex__data_pipe_lsu_wavefronts_mem_shared.sum": 1225856796,
+     "l1tex__t_sector_hit_rate.pct": 50.01,
+     "lts__t_sector_hit_rate.pct": 89.1,
+     "lts__t_sectors_srcunit_tex.sum": 618903538,
+     "lts__t_sectors_srcunit_tex_op_read.sum": 618891009,
+     "lts__t_sectors_srcunit_tex_op_red.sum": 0,
+     "lts__t_sectors_srcunit_tex_op_write.sum": 12529,
+     "sm__cycles_elapsed.avg": 8897492.61,
+     "smsp__issue_active.avg.per_cycle_active": 0.08,
+     "smsp__issue_inst0.avg.pct_of_peak_sustained_active": 91.6,
+     "smsp__warps_active.avg.per_cycle_active": 4,
+     "smsp__warps_eligible.avg.per_cycle_active": 0.1
+    }
+   },
+   "rules": {
+    "global_sectors_excess": {
+     "count": 78720640,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "global accesses ask the L2 for more sectors than their active lanes and access size need: scattered or padded lanes, each extra sector a further L2 request",
+     "fix": "make a warp's lanes touch contiguous words (a lane-major layout, a transposed index, a staging copy through shared memory), drop the lanes that move nothing, then profile again; a gather scattered by design declares its count for its window with the reason",
+     "sites": [
+      {
+       "where": "0x0850",
+       "count": 2368,
+       "what": "STG.E desc[UR8][R6.64], R0: 4736 L2 sectors, 2368 for its lanes, 2368 in excess"
+      },
+      {
+       "where": "0x0860",
+       "count": 2368,
+       "what": "STG.E desc[UR8][R6.64+0x4], R3: 4736 L2 sectors, 2368 for its lanes, 2368 in excess"
+      },
+      {
+       "where": "0x0ee0",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x8000], desc[UR8][R10.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0f20",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7e00], desc[UR8][R12.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0f50",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7c00], desc[UR8][R14.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0f80",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7a00], desc[UR8][R16.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0fb0",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7800], desc[UR8][R18.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0fd0",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7600], desc[UR8][R20.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0fe0",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7400], desc[UR8][R30.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x0ff0",
+       "count": 9838896,
+       "what": "LDGSTS.E.128 [R24+-0x7200], desc[UR8][R26.64]: 19677792 L2 sectors, 9838896 for its lanes, 9838896 in excess"
+      },
+      {
+       "where": "0x1150",
+       "count": 2368,
+       "what": "STG.E desc[UR8][R12.64], R5: 4736 L2 sectors, 2368 for its lanes, 2368 in excess"
+      },
+      {
+       "where": "0x1160",
+       "count": 2368,
+       "what": "STG.E desc[UR8][R12.64+0x4], R4: 4736 L2 sectors, 2368 for its lanes, 2368 in excess"
+      }
+     ]
+    },
+    "profiler_verdicts": {
+     "count": 4,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "the profiler's built-in rules report optimizations or warnings on the kernel",
+     "fix": "read the named rule's description, change the kernel, and profile again; or declare the verdicts accepted",
+     "sites": [
+      {
+       "where": "IssueSlotUtilization",
+       "count": 1,
+       "what": "OPT, estimated speedup 91.6% (local): The scheduler issues an instruction only every 12 cycles on average, indicating severe issue starvation. This workload is heavily underutilized. Check the Launch Statistics section for grid and block size issues, and the Occupancy section for resource limits. Out of the maximum of 16 warps per scheduler, this workload allocates an average of 4.00 active warps per scheduler, but only an average of 0.10 warps were eligible per cycle. Eligible warps are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible warp results in no instruction being issued and the issue slot remains unused. To increase the number of eligible warps, avoid possible load imbalances due to highly different execution durations per warp. Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too."
+      },
+      {
+       "where": "CPIStall",
+       "count": 1,
+       "what": "OPT, estimated speedup 46.21% (global): On average, each warp of this workload spends 24.0 cycles being stalled waiting for sibling warps at a CTA barrier. A high number of warps waiting at a barrier is commonly caused by diverging code paths before a barrier. This causes some warps to wait a long time until other warps reach the synchronization point. Whenever possible, try to divide up the work into blocks of uniform workloads. If the block size is 512 threads or greater, consider splitting it into smaller groups. This can increase eligible warps without affecting occupancy, unless shared memory becomes a new occupancy limiter. Also, try to identify which barrier instruction causes the most stalls, and optimize the code executed before that synchronization point first. Barriers themselves are cheap when all warps arrive uniformly; most samples accumulate on faster warps waiting for stragglers. In tensor workflows, barrier/group stalls can correspond to expected synchronization phases. This stall type represents about 50.4% of the total average of 47.6 cycles between issuing two instructions."
+      },
+      {
+       "where": "UncoalescedGlobalAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 48.63% (global): This workload has uncoalesced global accesses resulting in a total of 78720640 excessive sectors (50% of the total 157445720 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source locations. The CUDA Programming Guide (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional information on reducing uncoalesced device memory accesses."
+      },
+      {
+       "where": "UncoalescedSharedAccess",
+       "count": 1,
+       "what": "OPT, estimated speedup 83.43% (global): This workload has uncoalesced shared accesses resulting in a total of 137746320 excessive wavefronts (87% of the total 158045999 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations. The CUDA Best Practices Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c-ab) has an example on optimizing shared memory accesses."
+      }
+     ]
+    },
+    "shared_wavefronts_excess": {
+     "count": 137746320,
+     "bound": false,
+     "default": 0,
+     "declarable": true,
+     "message": "shared-memory accesses take more wavefronts than their conflict-free count: bank conflicts or misaligned wide accesses, each extra wavefront a further pass of the memory pipe",
+     "fix": "change the shared layout so the lanes of a warp touch distinct banks (padding, a swizzle, a wider access per lane), then profile again",
+     "sites": [
+      {
+       "where": "0x0ee0",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x8000], desc[UR8][R10.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0f20",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7e00], desc[UR8][R12.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0f50",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7c00], desc[UR8][R14.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0f80",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7a00], desc[UR8][R16.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0fb0",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7800], desc[UR8][R18.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0fd0",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7600], desc[UR8][R20.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0fe0",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7400], desc[UR8][R30.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x0ff0",
+       "count": 17218068,
+       "what": "LDGSTS.E.128 [R24+-0x7200], desc[UR8][R26.64]: 19677792 wavefronts, 2459724 without conflicts, 17218068 in excess"
+      },
+      {
+       "where": "0x10b0",
+       "count": 1776,
+       "what": "LDS R5, [R5+-0x7200]: 2368 wavefronts, 592 without conflicts, 1776 in excess"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
