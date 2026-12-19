@@ -1,0 +1,24 @@
+{
+ "card": "NVIDIA B200",
+ "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+ "format": "warpline-diagnostics-recording/1",
+ "label": "@warpline//probes/record:b200_cluster_clock_1800",
+ "probe": "probes/sm100a.cu",
+ "summaries": {
+  "b200_cluster_clock_1800": {
+   "card": "NVIDIA B200",
+   "cases": 4,
+   "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+   "format": "warpline-diagnostics/1",
+   "groups": [
+    10
+   ],
+   "locked_mhz": 1800,
+   "missing": [],
+   "phase": "full",
+   "process_failures": [],
+   "program": "probes/sm100a.cu",
+   "written": 4
+  }
+ }
+}

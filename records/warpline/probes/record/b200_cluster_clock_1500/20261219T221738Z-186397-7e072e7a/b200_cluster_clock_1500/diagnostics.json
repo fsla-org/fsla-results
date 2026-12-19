@@ -1,0 +1,29 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "full",
+ "program": "probes/sm100a.cu",
+ "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+ "card": "NVIDIA B200",
+ "locked_mhz": 1500,
+ "cases": 4,
+ "written": 4,
+ "missing": [],
+ "process_failures": [],
+ "groups": [
+  10
+ ],
+ "states": {
+  "g10.push.c8.async.r16.d1.ordered.w4": {
+   "file": "core-g10.jsonl"
+  },
+  "g10.push.c8.async.r512.d1.ordered.w4": {
+   "file": "core-g10.jsonl"
+  },
+  "g10.bulk.c8.chunk2304.receiver_barrier": {
+   "file": "core-g10.jsonl"
+  },
+  "g10.global.st_global": {
+   "file": "core-g10.jsonl"
+  }
+ }
+}
