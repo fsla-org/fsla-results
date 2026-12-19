@@ -1,0 +1,35 @@
+{
+ "format": 2,
+ "key": "9856f305898d1bd78aa70c65",
+ "label": "@warpline//probes/record:b200_producer_unlocked",
+ "ok": true,
+ "output": "20261219T215118Z-357312-16527ede/output.json",
+ "parts": [
+  "b200_producer_unlocked/cases.json",
+  "b200_producer_unlocked/core-g9.jsonl",
+  "b200_producer_unlocked/diagnose.log",
+  "b200_producer_unlocked/diagnostics.json"
+ ],
+ "provenance": {
+  "checkouts": {
+   "warpline": {
+    "branch": null,
+    "checkout": "warpline",
+    "diff_sha256": null,
+    "git_sha": "569a400131774fb63cd895d5b9d40e70553ddb84"
+   }
+  },
+  "device": null,
+  "host": "DESKTOP-MKIUJID",
+  "inputs": {}
+ },
+ "run": "20261219T215118Z-357312-16527ede",
+ "semantics": {
+  "card": null,
+  "locked_mhz": [],
+  "measures": "a card's diagnostic cases by the probe at one locked SM clock",
+  "probe": "probes/sm100a.cu"
+ },
+ "utc": "2026-12-19T21:51:18Z",
+ "wall_s": null
+}

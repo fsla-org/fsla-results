@@ -1,0 +1,49 @@
+{
+ "format": "warpline-diagnostics/1",
+ "phase": "full",
+ "program": "probes/sm100a.cu",
+ "commit": "569a400131774fb63cd895d5b9d40e70553ddb84",
+ "card": null,
+ "locked_mhz": null,
+ "cases": 8,
+ "written": 8,
+ "missing": [],
+ "process_failures": [],
+ "groups": [
+  9
+ ],
+ "states": {
+  "g9.traffic.b4.sw4.r3000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b4.sw4.r5000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b4.sw8.r3000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b4.sw8.r5000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b6.sw4.r3000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b6.sw4.r5000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b6.sw8.r3000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  },
+  "g9.traffic.b6.sw8.r5000": {
+   "file": "core-g9.jsonl",
+   "how": "skipped: the session's deadline passed"
+  }
+ }
+}
