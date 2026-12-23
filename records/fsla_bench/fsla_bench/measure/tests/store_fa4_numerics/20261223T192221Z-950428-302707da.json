@@ -1,0 +1,39 @@
+{
+ "format": 2,
+ "key": "04d860d2afa147b8230b6318",
+ "label": "@fsla_bench//fsla_bench/measure/tests:store_fa4_numerics",
+ "ok": true,
+ "output": "20261223T192221Z-950428-302707da/output.json",
+ "provenance": {
+  "checkouts": {
+   "//fsla_bench/measure/tests:fa4_numerics": {
+    "branch": "numeric-evidence",
+    "checkout": "bench-numeric",
+    "diff_sha256": null,
+    "git_sha": "786af18d9e2cf7ea0b6afc15d07e4f15b8fefda2"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261223T192221Z-950428-302707da",
+ "semantics": {
+  "args": [
+   "fa4"
+  ],
+  "file": "fsla_bench/measure/tests/fa4_numerics.json",
+  "inputs": {
+   "//:pyproject.toml": "cc2b56e9904dbdf1371d30fea9968882e8a7d3f13901285f2be7601ec15d8fc1",
+   "//fsla_bench/measure/tests:__init__.py": "943b797098d2742c13d926c65ab964838aefe56056bf6857a6ab14cf01f99aff",
+   "//fsla_bench/measure/tests:numerics.py": "fbfdfcc6b29c631aef9c8fbaaa965ef89495b79caad457b27f6eb2cdbcc35fa9",
+   "//fsla_bench/measure/tests:test_forward_attention.py": "85106e06b08c588998802e850892a6dc553787eda5b1f3579cf1412edd7d062a",
+   "//fsla_bench/measure:__init__.py": "0aecb1d2930b291fce6a3fab4cd55139b5c9bfcd6679540249d2e296ab2f7876",
+   "//fsla_bench/measure:attention.py": "6d41246f0e99ea8bab7806aa724c7b123a96ff9fa234c77a8cdecb2a6f9fcf1f",
+   "//fsla_bench:__init__.py": "d754da1f949d02aeec21643c37e97ac51299da501e2b948829dd61a57ccb9966",
+   "//measure:bundle": "d881d595785a54df9e73706360b13ec6aa98fb3f0f9609c4d5cd6b19133bd0e6",
+   "@bench_env//:venv": "e14f35e0669fa1820afc40ac1b8f1c53de044195f8aaa6914858709779e677f1"
+  },
+  "source": "//fsla_bench/measure/tests:fa4_numerics"
+ },
+ "utc": "2026-12-23T19:22:21Z",
+ "wall_s": null
+}
