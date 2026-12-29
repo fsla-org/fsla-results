@@ -1,0 +1,75 @@
+{
+ "format": 2,
+ "key": "821fe6c97e647310522b6c67",
+ "label": "@fsla//tests/integration:store_state_stress",
+ "ok": true,
+ "output": "20261229T222823Z-704758-af59f314/output.json",
+ "provenance": {
+  "checkouts": {
+   "//tests/integration:state_stress": {
+    "branch": "v1-evidence",
+    "checkout": "v1-evidence",
+    "diff_sha256": null,
+    "git_sha": "dea147490f8e99a48da8c60c45580600d627e692"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261229T222823Z-704758-af59f314",
+ "semantics": {
+  "args": [
+   "stress"
+  ],
+  "file": "tests/integration/state_stress.json",
+  "inputs": {
+   "//:library": "7e0f087b0053002167ec4152f8b8ad69c1a18534b4fda6baf035673882e611b2",
+   "//:pyproject.toml": "7ad0bbbf1f55f3302c7f87edf7849ed473a17d2eb4985764be1fcad054c2852e",
+   "//fsla/operands:factors": "98c6e8f6a9dd120a891e493d3f9820bfd755b7a488e048dbe13cbb98446bbea2",
+   "//fsla/operands:masks": "e19dab0db3a19022dbb4747c006cbe9090dd9a6a4fe24d21e9002d9e772b180e",
+   "//fsla/operands:quant": "7c28e8daf13e55f6456bac61d9c3f4513e403db1899ec6458600e08a38090a88",
+   "//fsla/ops:_ext": "2351741b7204dfd760c0b9269de6f9bc8dcae8a483cda497d78eaa750af136c9",
+   "//fsla/ops:carry": "207c61d2ef01a61e25a739136a56d3f0c5c4f33c4e60b3a3e2692a9c511f20b1",
+   "//fsla/ops:carry_plan": "162de67c7a867b70d216497535957ffb11b7a6757cb679c3807d1b7a248cb209",
+   "//fsla/ops:constants": "3f615c7c62613165217e2a66c6e70b8070a503cf693f4dfe9097111b26fcb798",
+   "//fsla/ops:decode": "9074e0e800c8d47a4079117c4e1359733e90dafd7ef34e32e7a16cd05bd5d7e0",
+   "//fsla/ops:init": "d4ab3d005be64de0608a461bf7a201af7bc4f1871e80db452380d32af1b26e74",
+   "//fsla/ops:intra": "4a561aa05deb1bcb68eb87b847c67d1567fad50778d34b6677c21a61c2718692",
+   "//fsla/ops:prefill": "37b6035b8ade5f1b0362ebe448bed3722a23b192c9b91d74e7d5fc6cd28460df",
+   "//fsla/ops:produce": "0dccdabd3e252352c3ac796fc10379a2744555766d1b059c261cc33bcb438dff",
+   "//fsla/ops:readout": "eb5c6c037beb211f45c326040e9c4e557fb3e5fc4afc198e24d31ba957f4cbb4",
+   "//fsla/ops:validation": "fb74ee289c0710df9dbe7be762ea1815a3da89afe8d0becdb1c287e5d2ca54c3",
+   "//fsla/ops:window": "59a5062e704c10a48caa0dc1c6441f5a76d5ff1092d0437ed9b786abf8040846",
+   "//fsla/oracle:naive": "c4e375ef35519b994422a131d1c14d46ea76e68ddc96b2b5625362158227db1d",
+   "//fsla/routing:producer": "acc147fc50fa358fa72272929bc2c0ba4f0c7dea1d3f0c6104c88269b109b0e5",
+   "//fsla/routing:projection": "0387c59cdf6ff55a0157c0dfd876af41c041b78a419fa6fea0e923e2ced0684d",
+   "//fsla/routing:side_gain": "7a4f9744e81848e02bdf8a02cfd21dfb9b141e5f2d500daa85f326fec8440cd9",
+   "//fsla/routing:types": "e16f70737de344a7c34b57b0487f6c45be5f2c6c3196b45e01ff67f41fddce41",
+   "//fsla:_state": "10c33d87f951275ee32565d921e86b4bad41b8c17170b13d74afeeb0276da4bb",
+   "//fsla:init": "62866107772b2fa51cf6551b485feab01368f30ebc2d521fa1fc6f65a21f137a",
+   "//fsla:layer": "9cc399aba7fbb7535a7a732443f0aa988158b69b11ecc27f78f9dfd956cd2ec5",
+   "//fsla:state_format": "16d74104aebe82da8ec6ab8d85df2937037f2d2d3552b5590f3c814e3a0886f1",
+   "//measure/cells:decode": "0574ad316a64931a25c8b6a836af6ffe46bab1d4e4b7bb18ca6b083518f8d8fc",
+   "//measure/cells:init": "fbc966606463b8525d5a123552e2f602f702c21555d6c7b7f0b958f96b754bd4",
+   "//measure/cells:layer": "f42e73146cb33baf94f831033e37fb0aa0673f57f9fd8b4e5adba612472cd7fd",
+   "//measure:__init__.py": "1b0e0310fb23a97877476c6b9b9cc905f8a12c71f1e40cfabb7911d91dcd0aa8",
+   "//measure:bundle": "eebc74c07d91f34bea658bb31385b311043258c75b4db21a6af41fa1f8465ac9",
+   "//measure:entries.bzl": "0e63428f23f83b71f293596a1864f2a988c254fb695d98982f7450b7c27ca452",
+   "//measure:subjects.py": "9ae8e8e0477419bf061653df70a95ab058a29d5062da7a2a8f036f6bfd9e9a44",
+   "//tests/integration:graph_edges.py": "7a97698a5e51bfc5433ba04c551445f6d1ec2ede631a3d32c5ec668af14884ca",
+   "//tests/integration:stream_discipline.py": "ecefd2520415475ab30fb0af3214aadf1af174aeec94d1aac0d4af2a9b0414b5",
+   "//tests/oracle:cells.py": "1be8eb7278bf8f2c112f4b5c74e2a189a6e777802ebabcd2fa943559b63f4fd1",
+   "//tests/oracle:chunked.py": "6d4bf12670f72ce2411b8724c3dc12b191ba92efc8220d07172b2f2b300901aa",
+   "//tests/oracle:evidence.py": "171591d086edcb5281225a8ee7ec234d399f299a2a9be0c3fc9af942efeac7a7",
+   "//tests/oracle:metrics.py": "6886e990a63fc56916c551ca030b39a918739be8e4b59f59bbbeff1db7bef928",
+   "//tests/oracle:reference.py": "8f7226126adf056c602e7f1d14854965c9910e979327af685c52e60e182425da",
+   "//tests/oracle:stress.py": "a9088f03060f3d1ba23245fa4af78cb1f898a034da8dd344b96d5765743e0a9d",
+   "//tests/oracle:tolerances.py": "59fde8dbd03900ae37e53246290ec57c1b257fad24fdc4852aed0e0c6d9bfa29",
+   "//tests:conftest.py": "91f2faaf6c347eac7e80ad1adc596d56efacc5aaf02085fac138f7a0c8818810",
+   "//tests:descriptors.py": "64ef37f4f3655721e1c8ada843724353fd96554373356065cfad6fad7ddef585",
+   "@fsla_env//:venv": "4284183cbabe064841073075dd598fb20dd7aac30c8d65310d64c1a540dd4eff"
+  },
+  "source": "//tests/integration:state_stress"
+ },
+ "utc": "2026-12-29T22:28:23Z",
+ "wall_s": null
+}
