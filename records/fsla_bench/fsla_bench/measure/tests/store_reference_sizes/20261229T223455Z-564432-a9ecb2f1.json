@@ -1,0 +1,43 @@
+{
+ "format": 2,
+ "key": "faa3c3fc126e6c61025392be",
+ "label": "@fsla_bench//fsla_bench/measure/tests:store_reference_sizes",
+ "ok": true,
+ "output": "20261229T223455Z-564432-a9ecb2f1/output.json",
+ "provenance": {
+  "checkouts": {
+   "//fsla_bench/measure/tests:reference_sizes": {
+    "branch": "v1-size-checks",
+    "checkout": "v1-size-checks",
+    "diff_sha256": null,
+    "git_sha": "0097f9b101711d18427a38f94fec259665c0ae6a"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261229T223455Z-564432-a9ecb2f1",
+ "semantics": {
+  "args": [
+   "centre"
+  ],
+  "file": "fsla_bench/measure/tests/reference_sizes.json",
+  "inputs": {
+   "//:pyproject.toml": "cc2b56e9904dbdf1371d30fea9968882e8a7d3f13901285f2be7601ec15d8fc1",
+   "//fsla_bench/measure/tests:__init__.py": "943b797098d2742c13d926c65ab964838aefe56056bf6857a6ab14cf01f99aff",
+   "//fsla_bench/measure/tests:linear_reference.py": "ce18db72f44504b8477af62fe996045effb9dcdcf4a69781f39b05377d1def4d",
+   "//fsla_bench/measure/tests:size_checks.py": "eecf8d2c96b40d40ee029238619fa6748ed8575459068f04ddded6ba07a91187",
+   "//fsla_bench/measure/tests:test_forward_attention.py": "3ca65e42c6dbe90f6f9d95388a1db3329eef616714afe7c324a05bc9ae21e349",
+   "//fsla_bench/measure:__init__.py": "0aecb1d2930b291fce6a3fab4cd55139b5c9bfcd6679540249d2e296ab2f7876",
+   "//fsla_bench/measure:attention.py": "8696bef0ea44607b86f7f5b9194778a83a0a8654986fc6efb64794bcf2c88d34",
+   "//fsla_bench/measure:forward.py": "0b84c473209365cb523d62eddc952f4424cc53518823c80958d69227e5e163ea",
+   "//fsla_bench/measure:groups.py": "28b8fc5f59127dd0ffdd3b7f383430cf7d4f353909283fdc20209a11aa41f5e3",
+   "//fsla_bench/measure:linear.py": "2a16cb8a9fe51ee9556a8bf12a12c6e6eba9b5947dfa50c5137b331cb5f86f6a",
+   "//fsla_bench:__init__.py": "d754da1f949d02aeec21643c37e97ac51299da501e2b948829dd61a57ccb9966",
+   "//measure:bundle": "fb66583f5944ec76932be3fd5a3da594c7815cad606cd766b7c7c191cb519170",
+   "@bench_env//:venv": "6e41537521d8e4798f8a755b25ed7adab5caeea44869f7d1d4f673f98a6a6590"
+  },
+  "source": "//fsla_bench/measure/tests:reference_sizes"
+ },
+ "utc": "2026-12-29T22:34:55Z",
+ "wall_s": null
+}
