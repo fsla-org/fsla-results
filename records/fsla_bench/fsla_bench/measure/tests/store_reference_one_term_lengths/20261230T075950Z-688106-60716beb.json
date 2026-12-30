@@ -1,0 +1,43 @@
+{
+ "format": 2,
+ "key": "6ab172f90b48f9170ef5b194",
+ "label": "@fsla_bench//fsla_bench/measure/tests:store_reference_one_term_lengths",
+ "ok": true,
+ "output": "20261230T075950Z-688106-60716beb/output.json",
+ "provenance": {
+  "checkouts": {
+   "//fsla_bench/measure/tests:reference_one_term_lengths": {
+    "branch": "t995-full-bench",
+    "checkout": "t995-full-bench",
+    "diff_sha256": null,
+    "git_sha": "65e5a3ee2c0415efb05a44f7814d412381268b85"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261230T075950Z-688106-60716beb",
+ "semantics": {
+  "args": [
+   "one_term_lengths"
+  ],
+  "file": "fsla_bench/measure/tests/reference_one_term_lengths.json",
+  "inputs": {
+   "//:pyproject.toml": "cc2b56e9904dbdf1371d30fea9968882e8a7d3f13901285f2be7601ec15d8fc1",
+   "//fsla_bench/measure/tests:__init__.py": "943b797098d2742c13d926c65ab964838aefe56056bf6857a6ab14cf01f99aff",
+   "//fsla_bench/measure/tests:linear_reference.py": "ce18db72f44504b8477af62fe996045effb9dcdcf4a69781f39b05377d1def4d",
+   "//fsla_bench/measure/tests:size_checks.py": "51af8ad1110b98f9b7bd03b54c73eaaf3f9273468600f3e2b71e0ab04d8ddb9c",
+   "//fsla_bench/measure/tests:test_forward_attention.py": "063a5654d08c2dc5f155d0a9ee55ea505ed9d35b30fee3dc04713d1298a23b43",
+   "//fsla_bench/measure:__init__.py": "0aecb1d2930b291fce6a3fab4cd55139b5c9bfcd6679540249d2e296ab2f7876",
+   "//fsla_bench/measure:attention.py": "7f16b10a75b7e6542eef6b86a38870d490f360f2357da0cdbc5d7b4bfb228f1d",
+   "//fsla_bench/measure:forward.py": "a655959c4b1bb6ca99d7513162a9f69dc732beec8c44fc569642b4e7af2f26af",
+   "//fsla_bench/measure:groups.py": "a37bf44be7e8b7a3648f3e51f6a62b3dce1b945e4153880071e5f4610a0f07d9",
+   "//fsla_bench/measure:linear.py": "7925d0743f439f39330e3168786df8e056bc795f0f69ae88b44d94fa539de0a5",
+   "//fsla_bench:__init__.py": "d754da1f949d02aeec21643c37e97ac51299da501e2b948829dd61a57ccb9966",
+   "//measure:bundle": "d401cb2e0234bc6e19d240e1d5925e0a3356afb357133e4b48f502e15d14b114",
+   "@bench_env//:venv": "76e8e29e05d9f22de224b0605554eaa2b55860536191e04f5c3e094e2b69c40a"
+  },
+  "source": "//fsla_bench/measure/tests:reference_one_term_lengths"
+ },
+ "utc": "2026-12-30T07:59:50Z",
+ "wall_s": null
+}
