@@ -1,0 +1,71 @@
+{
+ "format": 2,
+ "key": "4483e2ec66925d68fab98fa0",
+ "label": "@fsla//measure/tests:store_forward_numerics",
+ "ok": true,
+ "output": "20261230T074518Z-906476-3b2b3781/output.json",
+ "provenance": {
+  "checkouts": {
+   "//measure/tests:forward_numerics": {
+    "branch": "t995-full-candidate",
+    "checkout": "t995-full-candidate",
+    "diff_sha256": null,
+    "git_sha": "e1b58d12eb0907baacc30c296d39efa7fb912871"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261230T074518Z-906476-3b2b3781",
+ "semantics": {
+  "args": [
+   "measure/tests/test_forward_oracle.py"
+  ],
+  "file": "measure/tests/forward_numerics.json",
+  "inputs": {
+   "//:library": "7e0f087b0053002167ec4152f8b8ad69c1a18534b4fda6baf035673882e611b2",
+   "//:pyproject.toml": "7ad0bbbf1f55f3302c7f87edf7849ed473a17d2eb4985764be1fcad054c2852e",
+   "//fsla/operands:factors": "98c6e8f6a9dd120a891e493d3f9820bfd755b7a488e048dbe13cbb98446bbea2",
+   "//fsla/operands:masks": "e19dab0db3a19022dbb4747c006cbe9090dd9a6a4fe24d21e9002d9e772b180e",
+   "//fsla/ops:_ext": "2351741b7204dfd760c0b9269de6f9bc8dcae8a483cda497d78eaa750af136c9",
+   "//fsla/ops:carry": "207c61d2ef01a61e25a739136a56d3f0c5c4f33c4e60b3a3e2692a9c511f20b1",
+   "//fsla/ops:carry_plan": "162de67c7a867b70d216497535957ffb11b7a6757cb679c3807d1b7a248cb209",
+   "//fsla/ops:constants": "3f615c7c62613165217e2a66c6e70b8070a503cf693f4dfe9097111b26fcb798",
+   "//fsla/ops:decode": "9074e0e800c8d47a4079117c4e1359733e90dafd7ef34e32e7a16cd05bd5d7e0",
+   "//fsla/ops:init": "d4ab3d005be64de0608a461bf7a201af7bc4f1871e80db452380d32af1b26e74",
+   "//fsla/ops:intra": "4a561aa05deb1bcb68eb87b847c67d1567fad50778d34b6677c21a61c2718692",
+   "//fsla/ops:prefill": "37b6035b8ade5f1b0362ebe448bed3722a23b192c9b91d74e7d5fc6cd28460df",
+   "//fsla/ops:produce": "0dccdabd3e252352c3ac796fc10379a2744555766d1b059c261cc33bcb438dff",
+   "//fsla/ops:window": "59a5062e704c10a48caa0dc1c6441f5a76d5ff1092d0437ed9b786abf8040846",
+   "//fsla/routing:producer": "acc147fc50fa358fa72272929bc2c0ba4f0c7dea1d3f0c6104c88269b109b0e5",
+   "//fsla/routing:projection": "0387c59cdf6ff55a0157c0dfd876af41c041b78a419fa6fea0e923e2ced0684d",
+   "//fsla/routing:side_gain": "7a4f9744e81848e02bdf8a02cfd21dfb9b141e5f2d500daa85f326fec8440cd9",
+   "//fsla/routing:types": "e16f70737de344a7c34b57b0487f6c45be5f2c6c3196b45e01ff67f41fddce41",
+   "//fsla:_state": "10c33d87f951275ee32565d921e86b4bad41b8c17170b13d74afeeb0276da4bb",
+   "//fsla:init": "62866107772b2fa51cf6551b485feab01368f30ebc2d521fa1fc6f65a21f137a",
+   "//fsla:layer": "eb20a4cf7a68f827fad0bed2c7024e0db430f389f46fcec79a69a69f01c44b55",
+   "//fsla:state_format": "16d74104aebe82da8ec6ab8d85df2937037f2d2d3552b5590f3c814e3a0886f1",
+   "//hardware:registry": "b8164a0880e726c1810ef391ff883cf888507839960d9f191bb6bcbd6cd5b6a5",
+   "//measure/cells:decode": "0574ad316a64931a25c8b6a836af6ffe46bab1d4e4b7bb18ca6b083518f8d8fc",
+   "//measure/cells:init": "fbc966606463b8525d5a123552e2f602f702c21555d6c7b7f0b958f96b754bd4",
+   "//measure/cells:layer": "dd105bbc740efd2678435f6a35e349527e8cb3b74a4f5b4d9d4fd857dbd08006",
+   "//measure/tests:test_forward_oracle.py": "7b499333a227f7fbc97dcf61114462c3083a50bc296b89f6e44b3a577c34d9b5",
+   "//measure:__init__.py": "1b0e0310fb23a97877476c6b9b9cc905f8a12c71f1e40cfabb7911d91dcd0aa8",
+   "//measure:bundle": "13fefac308ff073ac540baf7ab183f80122032c6cd5dab4456e740c163b5c3b6",
+   "//measure:entries.bzl": "0e63428f23f83b71f293596a1864f2a988c254fb695d98982f7450b7c27ca452",
+   "//measure:forward_facts.py": "fe5f3f31231c37052752bde4e4b7a7466c5300d9407f9c3133105d62bdf45a02",
+   "//measure:subjects.py": "9ae8e8e0477419bf061653df70a95ab058a29d5062da7a2a8f036f6bfd9e9a44",
+   "//tests/oracle:cells.py": "1be8eb7278bf8f2c112f4b5c74e2a189a6e777802ebabcd2fa943559b63f4fd1",
+   "//tests/oracle:chunked.py": "6d4bf12670f72ce2411b8724c3dc12b191ba92efc8220d07172b2f2b300901aa",
+   "//tests/oracle:evidence.py": "171591d086edcb5281225a8ee7ec234d399f299a2a9be0c3fc9af942efeac7a7",
+   "//tests/oracle:forward.py": "8f9aa39b3735c2412e82492a447cbdf503eeee70ae9368d2024e7aec5f52bbb3",
+   "//tests/oracle:metrics.py": "6886e990a63fc56916c551ca030b39a918739be8e4b59f59bbbeff1db7bef928",
+   "//tests/oracle:reference.py": "8f7226126adf056c602e7f1d14854965c9910e979327af685c52e60e182425da",
+   "//tests/oracle:tolerances.py": "59fde8dbd03900ae37e53246290ec57c1b257fad24fdc4852aed0e0c6d9bfa29",
+   "//tests:conftest.py": "91f2faaf6c347eac7e80ad1adc596d56efacc5aaf02085fac138f7a0c8818810",
+   "@fsla_env//:venv": "5d21b7af17e9a468d792d7a9b2698074b1f4c16636a58772fcf9cf47ca7d7688"
+  },
+  "source": "//measure/tests:forward_numerics"
+ },
+ "utc": "2026-12-30T07:45:18Z",
+ "wall_s": null
+}
