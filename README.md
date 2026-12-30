@@ -1,7 +1,7 @@
 # fsla-results
 
 The measurement records every reported FSLA number is read from: a repository of data and no code. The store's code --
-writing a record, checking them, the index and its views, the verdict, the dashboard -- is fsla-devtools'
+writing a record, checking them, the index and its views, the dashboard -- is fsla-devtools'
 (`fsla_devtools.results`); this repository holds what it stored.
 
     records/<workspace>/<package>/<target>/<run>.json      a sample (format 2: label, key, semantics, run, provenance,
@@ -24,7 +24,7 @@ writing a record, checking them, the index and its views, the verdict, the dashb
 Nothing derived from two records (a ratio, a baseline) is stored: that is the reader's. A recorded result is never
 rewritten; a new run is a new sample. fsla-devtools' README (`The results store`) is the store's whole contract: what a
 record holds, the refusals at the door (a machine path, a timing without its commits), the index's tables and views,
-and the verdict.
+and the measurement dashboard.
 
 ## Who writes here and who reads it
 
@@ -55,7 +55,7 @@ The store's command line runs on this checkout's records by `--root`:
 
     bazel run //:results -- --root records show [LABEL]
     bazel run //:results -- --root records sql "SELECT ..."
-    bazel run //:results -- --root records verdict --reference LABEL
+    bazel run //:results -- --root records dashboard --reference LABEL --out suite.html
 
 Bazel is fsla's pinned bazelisk (a fsla checkout's `python3 tools/bootstrap.py` links it), run through this checkout's
 front door (`bazel/bazel`, fsla-devtools' stub byte for byte, which `//:stub` holds), which runs fsla-devtools' from the
