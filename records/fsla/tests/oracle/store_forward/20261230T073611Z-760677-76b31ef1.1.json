@@ -1,0 +1,33 @@
+{
+ "format": 2,
+ "key": "d4706d9fa58bc31e480ebbb2",
+ "label": "@fsla//tests/oracle:store_forward",
+ "ok": true,
+ "output": "20261230T073611Z-760677-76b31ef1.1/output.json",
+ "provenance": {
+  "checkouts": {
+   "//tests/oracle:forward.results": {
+    "branch": "t995-full-encoding",
+    "checkout": "t995-full-encoding",
+    "diff_sha256": null,
+    "git_sha": "eb3d12e9ca023a1be239440195e9e13364786deb"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20261230T073611Z-760677-76b31ef1.1",
+ "semantics": {
+  "file": "tests/oracle/forward.layer-alt-entmax1.5-16x16x16-T8256-w2048-q4-h4-g4-s7605.result.json",
+  "inputs": {
+   "//:library": "7e0f087b0053002167ec4152f8b8ad69c1a18534b4fda6baf035673882e611b2",
+   "//hardware/kernels/prefill/tests:oracle_pair": "354eaddd6cdd289fb629ea01e836e77df2f125737e65681d0cf1f4175aa6874d",
+   "//measure/cells:layer": "dd105bbc740efd2678435f6a35e349527e8cb3b74a4f5b4d9d4fd857dbd08006",
+   "//tests/oracle:chunked.py": "6d4bf12670f72ce2411b8724c3dc12b191ba92efc8220d07172b2f2b300901aa",
+   "//tests/oracle:forward.py": "8f9aa39b3735c2412e82492a447cbdf503eeee70ae9368d2024e7aec5f52bbb3",
+   "@warpline//warpline/facts:facts_files": "a08383166abedbe1843cca0fee699986957ecfc5cd2aa7419b0cb3c958d5e16e"
+  },
+  "source": "//tests/oracle:forward.results"
+ },
+ "utc": "2026-12-30T07:36:11Z",
+ "wall_s": null
+}
