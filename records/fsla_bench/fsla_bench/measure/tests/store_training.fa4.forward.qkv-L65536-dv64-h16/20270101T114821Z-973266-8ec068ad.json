@@ -1,0 +1,42 @@
+{
+ "format": 2,
+ "key": "72454527cc86459d270d7977",
+ "label": "@fsla_bench//fsla_bench/measure/tests:store_training.fa4.forward.qkv-L65536-dv64-h16",
+ "ok": true,
+ "output": "20270101T114821Z-973266-8ec068ad/output.json",
+ "provenance": {
+  "checkouts": {
+   "//fsla_bench/measure/tests:training.fa4.forward.qkv-L65536-dv64-h16": {
+    "branch": "bench-training-checks",
+    "checkout": "bench-application-peak",
+    "diff_sha256": null,
+    "git_sha": "15852b5010b3aeca37bea58e8a0e8ca9f0ae5c94"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270101T114821Z-973266-8ec068ad",
+ "semantics": {
+  "args": [
+   "fa4.forward.qkv-L65536-dv64-h16"
+  ],
+  "file": "fsla_bench/measure/tests/training.fa4.forward.qkv-L65536-dv64-h16.json",
+  "inputs": {
+   "//:pyproject.toml": "2cb90dc59a48d48629fe5f83040dafcbcb954be87d12469b0b629b4bc3ad8c83",
+   "//fsla_bench/measure/tests:__init__.py": "943b797098d2742c13d926c65ab964838aefe56056bf6857a6ab14cf01f99aff",
+   "//fsla_bench/measure/tests:layer_reference.py": "a35ca682ec95b07d22be2e71c1753dbeadaaa24248104b21ca6823390dbf4fd9",
+   "//fsla_bench/measure/tests:training_checks.py": "375f4d8f4d6ed22b6e894a6fa2153034134cd1deefb76c17eb71da5b9b1a602f",
+   "//fsla_bench/measure:__init__.py": "0aecb1d2930b291fce6a3fab4cd55139b5c9bfcd6679540249d2e296ab2f7876",
+   "//fsla_bench/measure:groups.py": "d33a87aacfb2e366002bd5117e21ec37b5225847ee66327333a8fb26302bb342",
+   "//fsla_bench/measure:linear.py": "e1451db6974953a3c6bb9aecc80b51f108f0d1081f4e1fbc655eed00a0ef7546",
+   "//fsla_bench/measure:training.py": "4a6902b7b0fc07bcb2a4979030c91be3219aa524954f69ecd379f07697085580",
+   "//fsla_bench:__init__.py": "d754da1f949d02aeec21643c37e97ac51299da501e2b948829dd61a57ccb9966",
+   "//fsla_bench:layers.py": "d3c47f79a7984188822bdd7823b5929d33fe78321c706261ea37f3f6a8f976ed",
+   "//measure:bundle": "19b60fcc6c2269e6089d2cc468ffd366cb86c5a8649dfac43a857041ff954c94",
+   "@bench_env//:venv": "063c8682e4e205c24894cf890ffb4e94ea18dd0f6b82c430f4c231cf725d31ce"
+  },
+  "source": "//fsla_bench/measure/tests:training.fa4.forward.qkv-L65536-dv64-h16"
+ },
+ "utc": "2027-01-01T11:48:21Z",
+ "wall_s": null
+}
