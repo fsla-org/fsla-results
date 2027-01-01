@@ -1,0 +1,44 @@
+{
+ "format": 2,
+ "key": "48e31b9eba89146bc2d918fd",
+ "label": "@fsla_bench//fsla_bench/measure/tests:store_reference_extremes",
+ "ok": true,
+ "output": "20270101T093914Z-463671-5b103ab8/output.json",
+ "provenance": {
+  "checkouts": {
+   "//fsla_bench/measure/tests:reference_extremes": {
+    "branch": "master",
+    "checkout": "fsla-bench",
+    "diff_sha256": null,
+    "git_sha": "216e34c3b298aadc0cc32055dd15cc5cd9c7d054"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270101T093914Z-463671-5b103ab8",
+ "semantics": {
+  "args": [
+   "extremes"
+  ],
+  "file": "fsla_bench/measure/tests/reference_extremes.json",
+  "inputs": {
+   "//:pyproject.toml": "2cb90dc59a48d48629fe5f83040dafcbcb954be87d12469b0b629b4bc3ad8c83",
+   "//fsla_bench/measure/tests:__init__.py": "943b797098d2742c13d926c65ab964838aefe56056bf6857a6ab14cf01f99aff",
+   "//fsla_bench/measure/tests:linear_reference.py": "ce18db72f44504b8477af62fe996045effb9dcdcf4a69781f39b05377d1def4d",
+   "//fsla_bench/measure/tests:size_checks.py": "ebd8a981e01e7fc404cead7ee650e038c328a71d17c1012532e0ea224b162a5a",
+   "//fsla_bench/measure/tests:test_forward_attention.py": "6ff440806e5bb019f6d793851a35abb40578a3bafe2d3adb23dd9827aa3bb2de",
+   "//fsla_bench/measure:__init__.py": "0aecb1d2930b291fce6a3fab4cd55139b5c9bfcd6679540249d2e296ab2f7876",
+   "//fsla_bench/measure:attention.py": "d77d4d90578e045bdebc76c860cc59c33b67ff00a7e96036057170231c309ca9",
+   "//fsla_bench/measure:forward.py": "4be72be5a2dc4165a7bcf8b8899f0171e6d0770e5186d653c91994353bcd6f23",
+   "//fsla_bench/measure:groups.py": "d33a87aacfb2e366002bd5117e21ec37b5225847ee66327333a8fb26302bb342",
+   "//fsla_bench/measure:linear.py": "e1451db6974953a3c6bb9aecc80b51f108f0d1081f4e1fbc655eed00a0ef7546",
+   "//fsla_bench:__init__.py": "d754da1f949d02aeec21643c37e97ac51299da501e2b948829dd61a57ccb9966",
+   "//fsla_bench:layers.py": "d3c47f79a7984188822bdd7823b5929d33fe78321c706261ea37f3f6a8f976ed",
+   "//measure:bundle": "dadc107d75619fc6d1ef4d347bdfec008dc3ef67f3099b4f46f84de30b827c96",
+   "@bench_env//:venv": "4f2cb8d4b7431b4f936791c2e333a863b5fd8dd1dfa360cd165c3b9a551172dc"
+  },
+  "source": "//fsla_bench/measure/tests:reference_extremes"
+ },
+ "utc": "2027-01-01T09:39:14Z",
+ "wall_s": null
+}
