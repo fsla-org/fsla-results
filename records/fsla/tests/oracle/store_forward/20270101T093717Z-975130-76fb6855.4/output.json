@@ -1,0 +1,853 @@
+{
+ "format": 1,
+ "key": "carry-alt-k4-16x16x16-T12288-carried-s7602",
+ "arm": {
+  "cell": "carry-alt-k4-16x16x16-T12288-carried-s7602",
+  "cell_source": "tests.oracle.forward:cells",
+  "params": {},
+  "paths": {
+   "A": "tests.oracle.forward:fp64_producer_fp64_recurrence",
+   "B": "tests.oracle.forward:gpu_producer_fp64_recurrence",
+   "C": "tests.oracle.forward:gpu_op"
+  },
+  "prepare": "tests.oracle.forward:prepare",
+  "relations": [
+   {
+    "fields": [
+     "y",
+     "state"
+    ],
+    "rules": "tests.oracle.forward:PREFILL_RULES",
+    "x": "B",
+    "y": "C"
+   },
+   {
+    "fields": [
+     "y",
+     "mass",
+     "state_values",
+     "state_mass"
+    ],
+    "rules": null,
+    "x": "A",
+    "y": "B"
+   },
+   {
+    "fields": [
+     "y",
+     "state_values",
+     "state_mass"
+    ],
+    "rules": null,
+    "x": "A",
+    "y": "C"
+   }
+  ]
+ },
+ "timeout_s": 120,
+ "wall_s": 2.403,
+ "outcome": {
+  "cell": "carry-alt-k4-16x16x16-T12288-carried-s7602",
+  "error": null,
+  "paths": {
+   "A": {
+    "error": null,
+    "slots": [
+     "mass",
+     "state",
+     "state_mass",
+     "state_values",
+     "y"
+    ]
+   },
+   "B": {
+    "error": null,
+    "slots": [
+     "mass",
+     "state",
+     "state_mass",
+     "state_values",
+     "y"
+    ]
+   },
+   "C": {
+    "error": null,
+    "slots": [
+     "state",
+     "state_mass",
+     "state_values",
+     "y"
+    ]
+   }
+  },
+  "relations": {
+   "B-C": {
+    "x": "B",
+    "y": "C",
+    "rules": "tests.oracle.forward:PREFILL_RULES",
+    "error": null,
+    "slots": [
+     {
+      "slot": "y",
+      "slots": 786432,
+      "failed": 0,
+      "worst": {
+       "at": [
+        0,
+        32,
+        0,
+        57
+       ],
+       "error": 0.0009824076676562266,
+       "allowance": 0.028082618597008443,
+       "ratio": 0.03498276573684191,
+       "clause": "clause (atol per slot, rtol None)",
+       "kernel": -0.126953125,
+       "oracle": -0.12597071733234377
+      },
+      "message": null,
+      "margins": {
+       "output": "prefill readout",
+       "what": "carry-alt-k4-16x16x16-T12288-carried-s7602 B-C y",
+       "slots": 786432,
+       "failed": 0,
+       "worst": 0.03498276573684191,
+       "binding": [
+        786432
+       ],
+       "frontier": {
+        "1e-08": 0.0009824076676562266,
+        "1e-07": 0.0009824076676562266,
+        "1e-06": 0.0009824076676562266,
+        "1e-05": 0.0009824076676562266,
+        "0.0001": 0.0009824076676562266,
+        "0.001": 0.0009824076676562266,
+        "0.01": 0.0007858432576585139,
+        "0.1": 0.0005578279827807599,
+        "1": 0.0004884073371421221,
+        "10": 0.00017793325343853559,
+        "100": 0.00015857551697330362
+       }
+      },
+      "statistics": {
+       "slots": 786432,
+       "relative_l2": 0.0025988065991319237,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.04565273172769511,
+       "reference_l2": 17.566806142074764,
+       "max_abs": 0.0009824076676562266,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       },
+       "token_head_l2": {
+        "count": 12288,
+        "median": 0.00026866002635071175,
+        "p99": 0.001281831347567626,
+        "max": 0.0019563645873286505
+       },
+       "worst_positions": [
+        {
+         "token": 86,
+         "head": 0,
+         "error": 0.0019563645873286505
+        },
+        {
+         "token": 16,
+         "head": 0,
+         "error": 0.0019049312625819038
+        },
+        {
+         "token": 48,
+         "head": 0,
+         "error": 0.001854735324598399
+        },
+        {
+         "token": 112,
+         "head": 0,
+         "error": 0.0018498450106834814
+        },
+        {
+         "token": 2,
+         "head": 0,
+         "error": 0.0018349060940000689
+        },
+        {
+         "token": 32,
+         "head": 0,
+         "error": 0.0017997616481770897
+        },
+        {
+         "token": 36,
+         "head": 0,
+         "error": 0.0017811546091804692
+        },
+        {
+         "token": 31,
+         "head": 0,
+         "error": 0.0017331539783819994
+        }
+       ],
+       "windows": [
+        {
+         "window": 0,
+         "start": 0,
+         "end": 4096,
+         "relative_l2": 0.0027825903105146324,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.039962431303174985,
+         "reference_l2": 14.361593638908362,
+         "max_abs": 0.0009824076676562266,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0004784698371249393,
+          "p99": 0.0015293308370159268,
+          "max": 0.0019563645873286505
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 1,
+         "start": 4096,
+         "end": 8192,
+         "relative_l2": 0.0022267825144299223,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.01747971816623161,
+         "reference_l2": 7.8497644260093296,
+         "max_abs": 0.00020776404714932528,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0002672581098392457,
+          "p99": 0.0003797196806120303,
+          "max": 0.0004412676816112512
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 2,
+         "start": 8192,
+         "end": 12288,
+         "relative_l2": 0.0021120509881272166,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.013477219719550177,
+         "reference_l2": 6.381105283590054,
+         "max_abs": 0.00016517687845667844,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.00020725633540566717,
+          "p99": 0.0002751124605872557,
+          "max": 0.0003182554678718346
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        }
+       ]
+      }
+     },
+     {
+      "slot": "state",
+      "slots": 266240,
+      "failed": 0,
+      "worst": {
+       "at": [
+        0,
+        0,
+        3651,
+        13
+       ],
+       "error": 0.0020180043196108832,
+       "allowance": 0.024835747170473793,
+       "ratio": 0.08125402089815145,
+       "clause": "clause (atol per slot, rtol None)",
+       "kernel": -0.23494362831115723,
+       "oracle": -0.2369616326307681
+      },
+      "message": null,
+      "margins": {
+       "output": "prefill state",
+       "what": "carry-alt-k4-16x16x16-T12288-carried-s7602 B-C state",
+       "slots": 266240,
+       "failed": 0,
+       "worst": 0.08125402089815145,
+       "binding": [
+        266240
+       ],
+       "frontier": {
+        "1e-08": 0.002426797367234723,
+        "1e-07": 0.002426797367234723,
+        "1e-06": 0.002426797367234723,
+        "1e-05": 0.002426797367234723,
+        "0.0001": 0.002426797367234723,
+        "0.001": 0.0021456390351604904,
+        "0.01": 0.0021456390351604904,
+        "0.1": 0.0018932528410612803,
+        "1": 0.001565266230237154,
+        "10": 0.0010846754538875033,
+        "100": 0.0006372812722362387
+       }
+      },
+      "statistics": {
+       "slots": 266240,
+       "relative_l2": 0.000968214304770446,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.21449884546309075,
+       "reference_l2": 221.54066967017835,
+       "max_abs": 0.002426797367234723,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       }
+      }
+     }
+    ]
+   },
+   "A-B": {
+    "x": "A",
+    "y": "B",
+    "rules": null,
+    "error": null,
+    "slots": [
+     {
+      "slot": "y",
+      "slots": 786432,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 786432,
+       "relative_l2": 0.0025218237878526155,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.04429675675134584,
+       "reference_l2": 17.565365575786497,
+       "max_abs": 0.0007450502027458589,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       },
+       "token_head_l2": {
+        "count": 12288,
+        "median": 0.0002746966728797977,
+        "p99": 0.0011828092576372617,
+        "max": 0.0021970187517843017
+       },
+       "worst_positions": [
+        {
+         "token": 112,
+         "head": 0,
+         "error": 0.0021970187517843017
+        },
+        {
+         "token": 192,
+         "head": 0,
+         "error": 0.001941922514525704
+        },
+        {
+         "token": 7,
+         "head": 0,
+         "error": 0.0018971207012155713
+        },
+        {
+         "token": 40,
+         "head": 0,
+         "error": 0.001860101957207052
+        },
+        {
+         "token": 119,
+         "head": 0,
+         "error": 0.0017811840826539491
+        },
+        {
+         "token": 15,
+         "head": 0,
+         "error": 0.0017691886635932917
+        },
+        {
+         "token": 155,
+         "head": 0,
+         "error": 0.0017338030764135121
+        },
+        {
+         "token": 126,
+         "head": 0,
+         "error": 0.0017207212268018815
+        }
+       ],
+       "windows": [
+        {
+         "window": 0,
+         "start": 0,
+         "end": 4096,
+         "relative_l2": 0.0026436114421636834,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.03796180380571694,
+         "reference_l2": 14.359827318135233,
+         "max_abs": 0.0007450502027458589,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0004608314999350964,
+          "p99": 0.0014546856956499548,
+          "max": 0.0021970187517843017
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 1,
+         "start": 4096,
+         "end": 8192,
+         "relative_l2": 0.0022850272788996467,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.017937060797168867,
+         "reference_l2": 7.849823484736009,
+         "max_abs": 0.000183336760963701,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.00027219119375530485,
+          "p99": 0.00040249025107995726,
+          "max": 0.0004862864853743498
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 2,
+         "start": 8192,
+         "end": 12288,
+         "relative_l2": 0.0022127578683440174,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.01411970114637083,
+         "reference_l2": 6.381042114172992,
+         "max_abs": 0.00013438878813665667,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0002162607249673178,
+          "p99": 0.0003006984280448207,
+          "max": 0.0003974916329745904
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        }
+       ]
+      }
+     },
+     {
+      "slot": "mass",
+      "slots": 12288,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 12288,
+       "relative_l2": 0.0011388421446383108,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.22660120505902503,
+       "reference_l2": 198.9750784389808,
+       "max_abs": 0.013749058112355161,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       },
+       "token_head_l2": {
+        "count": 12288,
+        "median": 0.0009293943308044117,
+        "p99": 0.006526371174611967,
+        "max": 0.013749058112355161
+       },
+       "worst_positions": [
+        {
+         "token": 11682,
+         "head": 0,
+         "error": 0.013749058112355161
+        },
+        {
+         "token": 10480,
+         "head": 0,
+         "error": 0.011748076169497246
+        },
+        {
+         "token": 11142,
+         "head": 0,
+         "error": 0.01105139535341415
+        },
+        {
+         "token": 10426,
+         "head": 0,
+         "error": 0.011020445519195121
+        },
+        {
+         "token": 11507,
+         "head": 0,
+         "error": 0.01077751787771497
+        },
+        {
+         "token": 12264,
+         "head": 0,
+         "error": 0.010768137128356337
+        },
+        {
+         "token": 11471,
+         "head": 0,
+         "error": 0.01043229521531952
+        },
+        {
+         "token": 11349,
+         "head": 0,
+         "error": 0.009850007726023069
+        }
+       ],
+       "windows": [
+        {
+         "window": 0,
+         "start": 0,
+         "end": 4096,
+         "relative_l2": 0.0011026977505678537,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.04549710990308679,
+         "reference_l2": 41.2598192747353,
+         "max_abs": 0.00365347198696675,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0003482685849517386,
+          "p99": 0.002259166307302607,
+          "max": 0.00365347198696675
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 1,
+         "start": 4096,
+         "end": 8192,
+         "relative_l2": 0.0011400262588533421,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.11661613163613445,
+         "reference_l2": 102.2924960986679,
+         "max_abs": 0.00771386625708681,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0011829037998223324,
+          "p99": 0.005019716678764219,
+          "max": 0.00771386625708681
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 2,
+         "start": 8192,
+         "end": 12288,
+         "relative_l2": 0.0011405967875626382,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.18888831876771134,
+         "reference_l2": 165.60481392495433,
+         "max_abs": 0.013749058112355161,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0019793635704616896,
+          "p99": 0.007711056776929404,
+          "max": 0.013749058112355161
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        }
+       ],
+       "positive_support": {
+        "positive": [
+         12288
+        ],
+        "lost": [
+         0
+        ],
+        "lost_fraction": [
+         0.0
+        ],
+        "windows": [
+         {
+          "window": 0,
+          "start": 0,
+          "positive": [
+           4096
+          ],
+          "lost": [
+           0
+          ],
+          "lost_fraction": [
+           0.0
+          ]
+         },
+         {
+          "window": 1,
+          "start": 4096,
+          "positive": [
+           4096
+          ],
+          "lost": [
+           0
+          ],
+          "lost_fraction": [
+           0.0
+          ]
+         },
+         {
+          "window": 2,
+          "start": 8192,
+          "positive": [
+           4096
+          ],
+          "lost": [
+           0
+          ],
+          "lost_fraction": [
+           0.0
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "slot": "state_values",
+      "slots": 262144,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 262144,
+       "relative_l2": 0.0023798525543150474,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.24140880074207174,
+       "reference_l2": 101.43855353742802,
+       "max_abs": 0.0024709856560216903,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       }
+      }
+     },
+     {
+      "slot": "state_mass",
+      "slots": 4096,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 4096,
+       "relative_l2": 0.00014633295250660305,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.02882045778264862,
+       "reference_l2": 196.95124911354566,
+       "max_abs": 0.0017393228092892343,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       }
+      }
+     }
+    ]
+   },
+   "A-C": {
+    "x": "A",
+    "y": "C",
+    "rules": null,
+    "error": null,
+    "slots": [
+     {
+      "slot": "y",
+      "slots": 786432,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 786432,
+       "relative_l2": 0.003640450897670626,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.06394585087828467,
+       "reference_l2": 17.565365575786497,
+       "max_abs": 0.0010863142743975651,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       },
+       "token_head_l2": {
+        "count": 12288,
+        "median": 0.0003897767697938326,
+        "p99": 0.001749659751772195,
+        "max": 0.002851345764104468
+       },
+       "worst_positions": [
+        {
+         "token": 86,
+         "head": 0,
+         "error": 0.002851345764104468
+        },
+        {
+         "token": 192,
+         "head": 0,
+         "error": 0.002786463831587417
+        },
+        {
+         "token": 48,
+         "head": 0,
+         "error": 0.0027411335367054455
+        },
+        {
+         "token": 7,
+         "head": 0,
+         "error": 0.002739384138665901
+        },
+        {
+         "token": 40,
+         "head": 0,
+         "error": 0.002580544255919025
+        },
+        {
+         "token": 112,
+         "head": 0,
+         "error": 0.0025144374715344205
+        },
+        {
+         "token": 44,
+         "head": 0,
+         "error": 0.0024436967469112446
+        },
+        {
+         "token": 21,
+         "head": 0,
+         "error": 0.0023922932855295316
+        }
+       ],
+       "windows": [
+        {
+         "window": 0,
+         "start": 0,
+         "end": 4096,
+         "relative_l2": 0.0038526935872212247,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.05532401462218377,
+         "reference_l2": 14.359827318135233,
+         "max_abs": 0.0010863142743975651,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.0006641503072032537,
+          "p99": 0.0020800501139653796,
+          "max": 0.002851345764104468
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 1,
+         "start": 4096,
+         "end": 8192,
+         "relative_l2": 0.0032344019895711256,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.025389484696812296,
+         "reference_l2": 7.849823484736009,
+         "max_abs": 0.0002786144566833196,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.00038787001265170066,
+          "p99": 0.0005544975842193934,
+          "max": 0.0007191632251243396
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        },
+        {
+         "window": 2,
+         "start": 8192,
+         "end": 12288,
+         "relative_l2": 0.0030697563217089853,
+         "relative_l2_is_absolute": false,
+         "absolute_l2": 0.01958824436907381,
+         "reference_l2": 6.381042114172992,
+         "max_abs": 0.0002109075529335147,
+         "token_head_l2": {
+          "count": 4096,
+          "median": 0.00030112313708929536,
+          "p99": 0.00040123347776002157,
+          "max": 0.0005598027894926585
+         },
+         "nonfinite": {
+          "subject": 0,
+          "reference": 0
+         }
+        }
+       ]
+      }
+     },
+     {
+      "slot": "state_values",
+      "slots": 262144,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 262144,
+       "relative_l2": 0.0031324138139451453,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.31774752636725373,
+       "reference_l2": 101.43855353742802,
+       "max_abs": 0.0030079532665385766,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       }
+      }
+     },
+     {
+      "slot": "state_mass",
+      "slots": 4096,
+      "failed": null,
+      "worst": null,
+      "message": null,
+      "margins": null,
+      "statistics": {
+       "slots": 4096,
+       "relative_l2": 0.00030181570708741925,
+       "relative_l2_is_absolute": false,
+       "absolute_l2": 0.05944298051295524,
+       "reference_l2": 196.95124911354566,
+       "max_abs": 0.0027532214695003,
+       "nonfinite": {
+        "subject": 0,
+        "reference": 0
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "process": null
+}
