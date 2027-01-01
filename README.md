@@ -65,3 +65,20 @@ commit `MODULE.bazel` pins.
 
 This repository is developed in public, with its whole history. A record carries no machine path -- the store refuses
 one at the door (a path inside a home directory) -- so every record is stored as written.
+
+## Training checkpoints
+
+A completed fit has a JSON output with an artifact URL, byte count and SHA-256 digest.
+Its record also identifies the GitHub release asset by ID. The weight file lives in the
+public checkpoints-v1 release of this repository. The first successful publication creates
+that release. Cloning this repository downloads the records alone.
+
+For a specific checkpoint, read the artifact URL from the pinned fit output. Download the
+file and compare its SHA-256 and byte count to the record before loading it. FSLA Bench
+does this through Bazel. It resolves the checkpoint for validation or the selected winner
+for a held-out run. Table generation reads only the pinned records.
+
+Publishers need GitHub CLI access with permission to write release assets. The host
+verifies the served bytes before landing a record. Published filenames are the digest
+with a .pt suffix. Never replace an existing asset. Training resume state and learned
+timing inputs are disposable build outputs.
