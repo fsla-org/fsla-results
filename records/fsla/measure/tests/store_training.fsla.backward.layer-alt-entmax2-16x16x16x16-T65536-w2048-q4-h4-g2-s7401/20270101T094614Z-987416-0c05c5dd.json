@@ -1,0 +1,36 @@
+{
+ "format": 2,
+ "key": "1cc0b57a3a04ec66d67b39bb",
+ "label": "@fsla//measure/tests:store_training.fsla.backward.layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401",
+ "ok": true,
+ "output": "20270101T094614Z-987416-0c05c5dd/output.json",
+ "provenance": {
+  "checkouts": {
+   "//measure/tests:training.fsla.backward.layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401": {
+    "branch": "fsla-030-measure",
+    "checkout": "fsla-030-measure",
+    "diff_sha256": null,
+    "git_sha": "f5db6b9c4512ca0ab29b13b883cb3a2dd51a4bab"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270101T094614Z-987416-0c05c5dd",
+ "semantics": {
+  "args": [
+   "layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401",
+   "backward",
+   "_main/measure/layer_training_backward_stateless_layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401.entry.json"
+  ],
+  "file": "measure/tests/training.fsla.backward.layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401.json",
+  "inputs": {
+   "//measure/tests:training_checks.py": "29d6446228119284cfe72d71889b3a5b52f30bbf07762b9e80a0b81a86d83a93",
+   "//measure:layer_training_backward_stateless_layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401": "55b4639f8d1ce4e6223ac51475e5f204717920a7206b2cfde261e790870d82eb",
+   "//tests/oracle:layer_training": "c12d5b7c78a0ae228164f0e560796d906a6961f0e91e85f9c7b9273229c14eb8",
+   "@fsla_env//:venv": "2490d62dc68d67f953c5e460299b4d8b4eb20daf66b3aaa958ee884a553ff62f"
+  },
+  "source": "//measure/tests:training.fsla.backward.layer-alt-entmax2-16x16x16x16-T65536-w2048-q4-h4-g2-s7401"
+ },
+ "utc": "2027-01-01T09:46:14Z",
+ "wall_s": null
+}
