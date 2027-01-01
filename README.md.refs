@@ -1,4 +1,5 @@
 {"python": "3.11"}
+{"pinned_at": "4d7f1dc0a50c", "reviewed": true, "sha256": "", "target": "collections"}
 {"pinned_at": "643cf4d06456", "reviewed": true, "sha256": "", "target": "data:"}
 {"pinned_at": "643cf4d06456", "reviewed": true, "sha256": "", "target": "data:records/fsla/measure/store_oracle_tier/20261127T081208Z-9bee8ede/output.json"}
 {"pinned_at": "643cf4d06456", "reviewed": true, "sha256": "", "target": "records"}

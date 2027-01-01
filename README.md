@@ -36,6 +36,30 @@ cites a record by its path inside it (`data:records/fsla/measure/store_oracle_ti
 sample's output), so a citation resolves to fixed content; moving the pin to a newer commit is how a new record becomes
 citable.
 
+## Collections
+
+A collection is a plan plus its selected samples. Read a committed collection by ID
+from the same results revision as its records.
+
+    bazel run //:results -- --root records collection v0.3-systems
+
+Each manifest in `collections/` names its planned labels, exact source revisions
+and measurement requirements. A selected item pins one run and its complete semantics
+key. A single target can supply several items, including distinct oracle cells.
+The same sample may appear in multiple collections. Membership does not change
+measurement inputs, and a newer sample never replaces a pinned one.
+
+To collect a new plan, use the resolver's pending labels with Bazel in the producing
+checkout. Supply the store receipts from those builds to resolve the plan. Keep
+exploratory runs separate. A cache hit can point at an existing stored result.
+
+    bazel run //:results -- --root records collection plan.json --receipt target.stored.json --out selected.json
+
+Repeat `--receipt` for more targets. Review the returned decisions before committing
+the selection. Missing, incompatible, failed and ambiguous items remain explicit.
+A build refusal without a stored run carries a reason. The exporter reads the same
+selection, then checks workload comparability and numerical coverage separately.
+
 ## The gate and the index
 
     bazel test --config=gate //...   every sample consistent, every path declared, every citation read, the graph hermetic

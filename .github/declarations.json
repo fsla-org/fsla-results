@@ -12,6 +12,7 @@
     "README.md",
     "README.md.refs",
     "bazel",
+    "collections",
     "legacy_paths.json",
     "records",
     "requirements.in",
