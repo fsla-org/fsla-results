@@ -1,0 +1,24 @@
+{
+ "format": 2,
+ "key": "e4f56bc4a44d554fbee737d4",
+ "label": "@fsla_bench//train:validate.fa4-w128-bf896ffb74535612.kv8",
+ "ok": true,
+ "output": "20270102T074557Z-857093-d84b1a68/output.json",
+ "provenance": {
+  "checkouts": {
+   "bench": {
+    "diff_sha256": null,
+    "git_sha": "2bdbd590843f4c331990204b2331276c6aaa39d0"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270102T074557Z-857093-d84b1a68",
+ "semantics": {
+  "fit": "bf896ffb74535612aa40946404e05d57e12c55711e46edb617da1ecb66d973d5",
+  "result": "c98a75bbffb52c98516ef5b3bc9036993d785203f680060b0601a9b0d33ec345",
+  "stage": "validate"
+ },
+ "utc": "2027-01-02T07:46:12Z",
+ "wall_s": null
+}
