@@ -1,0 +1,50 @@
+{
+ "format": 2,
+ "key": "cf6989d1003dd4d55211eb6d",
+ "label": "@fsla//measure/tests:store_training.fsla.step.layer-alt-entmax2-16x16x16x16-T262144-w2048-q4-h4-g2-s7401",
+ "ok": true,
+ "output": "20270102T042551Z-513155-7cf0a3e3/output.json",
+ "provenance": {
+  "checkouts": {
+   "//measure/tests:training.fsla.step.layer-alt-entmax2-16x16x16x16-T262144-w2048-q4-h4-g2-s7401": {
+    "branch": "fsla-032-release",
+    "checkout": "fsla-032-release",
+    "diff_sha256": null,
+    "git_sha": "e553eb6494d0583a053b925c686acf885b6550a9"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270102T042551Z-513155-7cf0a3e3",
+ "semantics": {
+  "args": [
+   "layer-alt-entmax2-16x16x16x16-T262144-w2048-q4-h4-g2-s7401",
+   "step"
+  ],
+  "file": "measure/tests/training.fsla.step.layer-alt-entmax2-16x16x16x16-T262144-w2048-q4-h4-g2-s7401.json",
+  "inputs": {
+   "//:build/generated/carry_arms.py": "23357f93c63cfda2bbdf3450a8aa65d73bab509af6e936981581be05a7c5acdd",
+   "//:build/generated/carry_backward_plan_arms.py": "0a2137c48312eab10f883aaaa0b849a37f4df63fe3de4272e3fd9af314416618",
+   "//:build/generated/carry_backward_read_arms.py": "1dd6a6410754b22e629a117f35faf1b008a9000d38aa4cc153140451f8bdd0e3",
+   "//:build/generated/carry_backward_write_arms.py": "6deeb14e5678ede0c9f62acbcbe8332087187ac7e9788a00f2b16305d2893a71",
+   "//:build/generated/carry_plan_arms.py": "b53d60daad75ade0d47550e3c22f18fd4d3f010bf6187fbf9b2cfede57616c5e",
+   "//:build/generated/decode_arms.py": "793cc351a57b2166e434bc3bd20c1942607481b50fca63eb43ee58bea56c9150",
+   "//:build/generated/intra_arms.py": "3e08dd650c58ba31ad1bf7684f9cce9db519af3ab53605fbf2d8e612d976cc63",
+   "//:build/generated/intra_backward_arms.py": "c0dcbcd6267ad2188eb7599f67d66ddd9b557cd9bfa2fa858668ed73257c59af",
+   "//:build/generated/produce_decode_arms.py": "933abdc008710c4e35bf5d0462b53638168e96cc392baf6ac6e2f7ad1a362d89",
+   "//:build/generated/produce_prefill_arms.py": "d6d0a9227aee890982c2f8d0f4454ff31df5f6d3ad22dea4538ca216668b5693",
+   "//:build/generated/produce_prefill_backward_arms.py": "2198724856cebb9938490870df1c63b4dc33d7d59362a0d8fb93d147d6ee2744",
+   "//:build/generated/readout_arms.py": "cbf85ad85e220e87a9d82ee805a63fcafe205c433627a04bae42ed5cc97a2837",
+   "//:build/generated/readout_backward_arms.py": "eac7137114fd27a9ec9ce9cc711b7f84183dc3c978ebb903cb055cba9f713535",
+   "//:library": "d69cb5209a7f5baee02b78c7817d4338750ecc00f590645e388c615c836369a9",
+   "//measure/tests:training_checks.py": "2d199053d7016519c08232d88cbbfa6075f05511dec926fa8cd54d436dd449fb",
+   "//measure:bundle": "648be6e6559270ab47ad66fd43d63d8895046cd4a3a0b1daadb3118e052e5829",
+   "//measure:bundle_code": "b4ada5e5b9839cb1914971fd3f6d8e2d7641941dbb16897c2fa8922d11a3b5d7",
+   "//tests/oracle:layer_training": "0e5b68a0c6d8d25ae8dcee29bbf50da3fbf005d84824b3f73d2800c5bc72f98c",
+   "@fsla_env//:venv": "58a7ebb6d5ab86ac31bb5b87c7dc90b5ee9597ec8d939452986894cee9c8e7c0"
+  },
+  "source": "//measure/tests:training.fsla.step.layer-alt-entmax2-16x16x16x16-T262144-w2048-q4-h4-g2-s7401"
+ },
+ "utc": "2027-01-02T04:25:51Z",
+ "wall_s": null
+}
