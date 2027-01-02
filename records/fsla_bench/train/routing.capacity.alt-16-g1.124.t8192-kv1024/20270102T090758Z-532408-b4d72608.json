@@ -1,0 +1,30 @@
+{
+ "format": 2,
+ "key": "9aa5c500b57ce5fda5960e83",
+ "label": "@fsla_bench//train:routing.capacity.alt-16-g1.124.t8192-kv1024",
+ "ok": true,
+ "output": "20270102T090758Z-532408-b4d72608/output.json",
+ "provenance": {
+  "checkouts": {
+   "bench": {
+    "diff_sha256": null,
+    "git_sha": "75c591ad8eb0dd9fedf71e59bef2fbe7ae2f2c28"
+   },
+   "candidate": {
+    "branch": "fsla-032-release",
+    "checkout": "fsla-032-release",
+    "diff_sha256": null,
+    "git_sha": "e553eb6494d0583a053b925c686acf885b6550a9"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270102T090758Z-532408-b4d72608",
+ "semantics": {
+  "fit": "884659a9acd72b6ec2e94a0356c6b58768a716235a7ffa6bcc76f5a2aefbf131",
+  "result": "4a438e84f27210bc77678ddb5165c5023382229b407b17d977e6f76c183551d4",
+  "stage": "routing"
+ },
+ "utc": "2027-01-02T09:08:31Z",
+ "wall_s": null
+}
