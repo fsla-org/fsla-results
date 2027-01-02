@@ -1,0 +1,30 @@
+{
+ "format": 2,
+ "key": "ab62f7bb9eb28412218c7867",
+ "label": "@fsla_bench//train:evaluate.capacity.alt-8-g1.124.t16384-kv128",
+ "ok": true,
+ "output": "20270102T084358Z-071552-001788bb/output.json",
+ "provenance": {
+  "checkouts": {
+   "bench": {
+    "diff_sha256": null,
+    "git_sha": "3b89294cbe88b5d7e5b4184cdf2a06c728d16ab7"
+   },
+   "candidate": {
+    "branch": "fsla-032-release",
+    "checkout": "fsla-032-release",
+    "diff_sha256": null,
+    "git_sha": "e553eb6494d0583a053b925c686acf885b6550a9"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270102T084358Z-071552-001788bb",
+ "semantics": {
+  "fit": "549c725169b87579da4b00dd5b89a7d1937859caef4ebb69c59e418440f074e8",
+  "result": "db2517f20a7bd0ca728721012ffcb83f6e39837246ea676d969069b12211d4e4",
+  "stage": "evaluate"
+ },
+ "utc": "2027-01-02T08:44:07Z",
+ "wall_s": null
+}
