@@ -1,0 +1,38 @@
+{
+ "artifacts": {
+  "weights.pt": {
+   "asset_id": 988139416,
+   "bytes": 33767146,
+   "sha256": "542e6dd111a84558be2b4e3aa5d316115e03d4928814f9d393df14e447dbe55a",
+   "url": "https://github.com/fsla-org/fsla-results/releases/download/checkpoints-v1/542e6dd111a84558be2b4e3aa5d316115e03d4928814f9d393df14e447dbe55a.pt"
+  }
+ },
+ "format": 2,
+ "key": "0f168ddc72527e751eff5275",
+ "label": "@fsla_bench//train:fit.alt-16-g1-274cd17f35bbdd98",
+ "ok": true,
+ "output": "20270102T063950Z-705337-f68deece/output.json",
+ "provenance": {
+  "checkouts": {
+   "bench": {
+    "diff_sha256": null,
+    "git_sha": "44f49af73821fd66c3eb60fa4b5deca9e8457e7c"
+   },
+   "candidate": {
+    "branch": "fsla-032-release",
+    "checkout": "fsla-032-release",
+    "diff_sha256": null,
+    "git_sha": "e553eb6494d0583a053b925c686acf885b6550a9"
+   }
+  },
+  "host": "DESKTOP-MKIUJID"
+ },
+ "run": "20270102T063950Z-705337-f68deece",
+ "semantics": {
+  "fit": "274cd17f35bbdd985f873bcb2c31ac3ab1f709a41b17afd8984e23bcf3ef77b2",
+  "result": "3a335d654ef2bbf244a6f8431153352b59a97b564c3a3c0afefc8f77f27ebbba",
+  "stage": "fit"
+ },
+ "utc": "2027-01-02T06:47:41Z",
+ "wall_s": null
+}
